@@ -1,0 +1,59 @@
+{
+ "sequence": "V1_01_easy",
+ "t0_ns": 1403715273262142976,
+ "seed": 1,
+ "bag_start_offset_s": 0,
+ "sequence_duration_s": 145.55000012800002,
+ "events": [
+  {
+   "id": 0,
+   "type": "lowcontrast",
+   "t_start": 26.021,
+   "duration": 1.0,
+   "contrast": 0.08,
+   "noise_std": 6.0
+  },
+  {
+   "id": 1,
+   "type": "drop",
+   "t_start": 43.89,
+   "duration": 4.0,
+   "p_drop": 0.7
+  },
+  {
+   "id": 2,
+   "type": "blackout",
+   "t_start": 63.804,
+   "duration": 2.0
+  },
+  {
+   "id": 3,
+   "type": "blur",
+   "t_start": 83.283,
+   "duration": 1.0,
+   "length_px": 27,
+   "angle_deg": 62.7
+  },
+  {
+   "id": 4,
+   "type": "freeze",
+   "t_start": 100.02,
+   "duration": 0.5
+  },
+  {
+   "id": 5,
+   "type": "lowcontrast",
+   "t_start": 112.564,
+   "duration": 4.0,
+   "contrast": 0.08,
+   "noise_std": 6.0
+  },
+  {
+   "id": 6,
+   "type": "drop",
+   "t_start": 132.177,
+   "duration": 0.5,
+   "p_drop": 0.7
+  }
+ ]
+}

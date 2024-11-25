@@ -1,0 +1,65 @@
+{
+ "V1_01_easy": {
+  "start_offset_s": 0,
+  "gyro_bias_preflight": [
+   -0.00182,
+   0.020417,
+   0.078105
+  ],
+  "gyro_std_preflight": [
+   0.06291,
+   0.01212,
+   0.01611
+  ],
+  "gt_file": "ws/src/open_vins/ov_data/euroc_mav/V1_01_easy.csv",
+  "gt_sha256": "16543952bf69f3fb886008a26cc21d3c552deca8fa06087f0bc329c09d7fcbe3",
+  "imu_sha256": "4cef78a5cf7c8ee52016a160de4b50184da2a216d615feb7ebbbb3bc99efa89e",
+  "gt_bias_w_mean": [
+   -0.002154,
+   0.02109,
+   0.076469
+  ]
+ },
+ "V1_02_medium": {
+  "start_offset_s": 0,
+  "gyro_bias_preflight": [
+   -0.001876,
+   0.019549,
+   0.077575
+  ],
+  "gyro_std_preflight": [
+   0.03552,
+   0.00762,
+   0.00983
+  ],
+  "gt_file": "data/euroc/V1_02_medium/mav0/state_groundtruth_estimate0/data.csv",
+  "gt_sha256": "fed415eee44313584b9c4f61010dac146d5e4a4a35301db25b1ecd7d4d91b5f0",
+  "imu_sha256": "51804ce6362dc200fff3ed6a3aba1df769528badf1a877d19d5cac976a544c09",
+  "gt_bias_w_mean": [
+   -0.002158,
+   0.020777,
+   0.075813
+  ]
+ },
+ "V1_03_difficult": {
+  "start_offset_s": 0,
+  "gyro_bias_preflight": [
+   -0.002098,
+   0.019635,
+   0.07733
+  ],
+  "gyro_std_preflight": [
+   0.00191,
+   0.00217,
+   0.00196
+  ],
+  "gt_file": "data/euroc/V1_03_difficult/mav0/state_groundtruth_estimate0/data.csv",
+  "gt_sha256": "703ba51a854daba80f20df93e76605c2278b3f227afe2bcbe9eb4255186fc3d9",
+  "imu_sha256": "543835f7b7dd9d1287c9052955e030ade113c51dc97ec2c15d13a318521ad0d7",
+  "gt_bias_w_mean": [
+   -0.002353,
+   0.021811,
+   0.076601
+  ]
+ }
+}

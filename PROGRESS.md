@@ -29,3 +29,21 @@
   (e.g. V1_02 RIANN 1.119 vs 1.119, TG-DCM 1.154 vs 1.154). 50-270 us/sample -> fine at 200 Hz. TG-DCM's training set is
   Myon + TUM-VI rooms 1-3 (riann_dev/TG-DCM/src/tg_dcm/data.py), so EuRoC is held out. NOTE: on EuRoC TG-DCM is NOT better than
   RIANN (1.14-1.51 vs 1.06-1.37 deg) and Mahony is only ~0.5-1 deg worse (1.2-2.3 deg): MAV accelerations are small.
+
+## 16:35-17:20 Stage 2/3 (first data) and first end-to-end runs
+- vicon_room1.zip MD5 OK (5ce06b40...). Each sequence ships ASL zip + ROS1 bag; ASL extracted (`scripts/extract_euroc.sh`, SHA256 of inner
+  zips in data/euroc/SHA256SUMS), converted to rosbag2 with my `scripts/asl_to_rosbag2.py` (images on `/camX/image_raw_clean`).
+- OpenVINS built (Release) in `ws/` after the Ceres header fix. Node shebangs: setuptools `[build_scripts] executable=/usr/bin/env python3`
+  so nodes run with the project venv (onnxruntime, vqf).
+- Smoke run (clean V1_02, full graph OpenVINS + injector pass-through + monitor + rosbag2 record): **ATE 0.049 m (evo SE3 and posyaw)**,
+  in line with the OpenVINS docs' example table (mono 0.076-0.096 m on V1_02) -> baseline not broken.
+  Monitor CPU: 0.91 ms mean / 1.85 ms p99 per IMU callback (4 references), 0.46 ms per odom callback.
+  Problem: `run_subscribe_msckf` ignored SIGINT at shutdown -> run_one.sh escalates to SIGKILL after 20 s.
+- **Finding (reference inputs)**: the RIANN/TG-DCM benchmark HDF5 for EuRoC has the GT gyro bias subtracted (riann_dev prep/euroc.py;
+  verified: raw - b_w == HDF5 gyro to 2e-6 rad/s). On RAW EuRoC IMU (what a robot has) the references are 7-8 deg RMSE (EuRoC gyro
+  z-bias ~0.077 rad/s). With a pre-flight calibration (mean gyro over the first 2 s on the ground) they are within 0.1 deg of the
+  GT-bias oracle (RIANN 1.19/1.21/1.46 deg on V1_01/02/03). Decision: the monitor uses the pre-flight bias (param `gyro_bias`);
+  raw and GT-bias are ablations. `results/reference_accuracy.json`.
+- Dev injection run (V1_02, dev seed 99, NOT part of the evaluation): 4 s 70% frame drop, 4 s blur, 2 s blackout -> OpenVINS stereo
+  barely degraded (verr max 0.12 m/s vs 0.13 clean; ATE 0.049 -> 0.082 m). Short events do not produce failures on EuRoC.
+  -> running two harsher dev runs (8 s events, full drop, freeze) to choose the injection magnitudes BEFORE pre-registration.

@@ -1,0 +1,22 @@
+{
+ "sequence": "V1_02_medium",
+ "t0_ns": 1403715523912143104,
+ "seed": 2,
+ "bag_start_offset_s": 0,
+ "sequence_duration_s": 85.449999872,
+ "events": [
+  {
+   "id": 0,
+   "type": "drop",
+   "t_start": 27.729,
+   "duration": 8.0,
+   "p_drop": 1.0
+  },
+  {
+   "id": 1,
+   "type": "blackout",
+   "t_start": 48.084,
+   "duration": 8.0
+  }
+ ]
+}

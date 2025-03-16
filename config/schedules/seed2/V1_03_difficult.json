@@ -1,0 +1,38 @@
+{
+ "sequence": "V1_03_difficult",
+ "t0_ns": 1403715886584058112,
+ "seed": 2,
+ "bag_start_offset_s": 0,
+ "sequence_duration_s": 107.4,
+ "events": [
+  {
+   "id": 0,
+   "type": "freeze",
+   "t_start": 26.338,
+   "duration": 8.0
+  },
+  {
+   "id": 1,
+   "type": "lowcontrast",
+   "t_start": 49.378,
+   "duration": 2.0,
+   "contrast": 0.05,
+   "noise_std": 6.0
+  },
+  {
+   "id": 2,
+   "type": "blur",
+   "t_start": 68.96,
+   "duration": 2.0,
+   "length_px": 58,
+   "angle_deg": 38.1
+  },
+  {
+   "id": 3,
+   "type": "drop",
+   "t_start": 86.472,
+   "duration": 4.0,
+   "p_drop": 1.0
+  }
+ ]
+}

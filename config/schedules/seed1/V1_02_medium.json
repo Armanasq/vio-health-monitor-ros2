@@ -9,20 +9,13 @@
    "id": 0,
    "type": "blackout",
    "t_start": 25.548,
-   "duration": 4.0
+   "duration": 8.0
   },
   {
    "id": 1,
    "type": "freeze",
-   "t_start": 46.412,
-   "duration": 2.0
-  },
-  {
-   "id": 2,
-   "type": "drop",
-   "t_start": 63.674,
-   "duration": 4.0,
-   "p_drop": 0.7
+   "t_start": 50.412,
+   "duration": 4.0
   }
  ]
 }

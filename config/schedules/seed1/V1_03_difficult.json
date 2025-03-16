@@ -9,29 +9,29 @@
    "id": 0,
    "type": "blur",
    "t_start": 25.841,
-   "duration": 2.0,
-   "length_px": 33,
+   "duration": 4.0,
+   "length_px": 45,
    "angle_deg": 161.8
   },
   {
    "id": 1,
    "type": "lowcontrast",
-   "t_start": 41.654,
-   "duration": 4.0,
-   "contrast": 0.08,
+   "t_start": 43.654,
+   "duration": 8.0,
+   "contrast": 0.05,
    "noise_std": 6.0
   },
   {
    "id": 2,
    "type": "blackout",
-   "t_start": 60.795,
-   "duration": 2.0
+   "t_start": 66.795,
+   "duration": 4.0
   },
   {
    "id": 3,
    "type": "freeze",
-   "t_start": 79.328,
-   "duration": 0.5
+   "t_start": 87.328,
+   "duration": 1.0
   }
  ]
 }

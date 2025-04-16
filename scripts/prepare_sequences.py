@@ -39,7 +39,8 @@ def main():
         g = np.loadtxt(gt_path, delimiter=',', comments='#')
         tum = np.column_stack([g[:, 0] * 1e-9, g[:, 1:4], g[:, 5:8], g[:, 4]])  # t x y z qx qy qz qw
         np.savetxt(f'{R}/data/gt/{seq}.tum', tum, fmt='%.9f')
-        out[seq] = {'start_offset_s': off, 'gyro_bias_preflight': imu[first, 1:4].mean(0).round(6).tolist(),
+        cam_t0 = int(open(f'{m}/cam0/data.csv').read().splitlines()[1].split(',')[0])
+        out[seq] = {'start_offset_s': off, 't0_ns': cam_t0, 'gyro_bias_preflight': imu[first, 1:4].mean(0).round(6).tolist(),
                     'gyro_std_preflight': imu[first, 1:4].std(0).round(5).tolist(),
                     'gt_file': os.path.relpath(gt_path, R), 'gt_sha256': sha(gt_path),
                     'imu_sha256': sha(f'{m}/imu0/data.csv'),

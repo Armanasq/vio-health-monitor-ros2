@@ -1,6 +1,7 @@
 {
  "V1_01_easy": {
   "start_offset_s": 0,
+  "t0_ns": 1403715273262142976,
   "gyro_bias_preflight": [
    -0.00182,
    0.020417,
@@ -22,6 +23,7 @@
  },
  "V1_02_medium": {
   "start_offset_s": 0,
+  "t0_ns": 1403715523912143104,
   "gyro_bias_preflight": [
    -0.001876,
    0.019549,
@@ -43,6 +45,7 @@
  },
  "V1_03_difficult": {
   "start_offset_s": 0,
+  "t0_ns": 1403715886584058112,
   "gyro_bias_preflight": [
    -0.002098,
    0.019635,

@@ -42,14 +42,15 @@ def causal_idx(tq, t):
     return np.searchsorted(tq, t + 1e-6, side='right') - 1  # last sample at or before t
 
 
-def build(run, seq):
+def build(run, seq, mon_path=None, out_path=None):
     rec = read_rec(run)
     od = rec['odom']
-    mon = read_csv(os.path.join(run, 'monitor_log.csv'))
+    mon = read_csv(mon_path or os.path.join(run, 'monitor_log.csv'))
     sched = load_schedule(run)
     tg, pg, qg, vg = gt_full(seq)
     to = od[:, 0]
-    t0 = sched['t0_ns'] * 1e-9 if sched.get('t0_ns') else None
+    import json
+    t0 = (sched.get('t0_ns') or json.load(open(f'{R}/config/sequences.json'))[seq]['t0_ns']) * 1e-9
     grid = np.arange(np.ceil(to[0] / GRID) * GRID + 1.0, to[-1], GRID)
     grid = grid[(grid > tg[0] + 1.0) & (grid < tg[-1])]
     io = nearest(to, grid)
@@ -59,8 +60,7 @@ def build(run, seq):
     ok = np.abs(tg[ig] - grid) < 0.06  # V1_01 GT is 20 Hz
     grid, io, ig = grid[ok], io[ok], ig[ok]
     T = {'t': grid}
-    if t0 is not None:
-        T['t_rel'] = grid - t0
+    T['t_rel'] = grid - t0
     q_est, p_est, v_est = od[io, 4:8], od[io, 1:4], od[io, 8:11]
     Rg = np.array([quat_to_R(q) for q in qg[ig]])
     T['verr'] = np.linalg.norm(v_est - np.einsum('nji,nj->ni', Rg, vg[ig]), axis=1)
@@ -99,8 +99,8 @@ def build(run, seq):
         inj[a], eid[a] = 1, e['id']
     T['inj'], T['event_id'] = inj, eid
     keys = list(T)
-    np.savetxt(os.path.join(run, 'table.csv'), np.column_stack([T[k] for k in keys]), delimiter=',',
-               header=','.join(keys), comments='', fmt='%.9g')
+    np.savetxt(out_path or os.path.join(run, 'table.csv'), np.column_stack([T[k] for k in keys]), delimiter=',',
+               header=','.join(keys), comments='', fmt='%.17g')
     return T
 
 

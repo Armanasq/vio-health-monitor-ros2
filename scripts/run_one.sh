@@ -16,7 +16,8 @@ ros2 launch estimator_health study.launch.py out_dir:="$OUT" schedule:="$SCHED" 
 LP=$!
 ros2 bag record -o "$OUT/rec" /ov_msckf/odomimu /ov_msckf/poseimu /fault_injector/event /estimator_health/signals > "$OUT/record.log" 2>&1 &
 RP=$!
-sleep 6
+python3 "$R/scripts/wait_graph.py" > "$OUT/wait_graph.log" 2>&1 || true
+sleep 1
 T0=$(date +%s.%N)
 ros2 bag play "$R/data/bags/$SEQ" --start-offset "$OFF" --read-ahead-queue-size 2000 \
      --topics /imu0 /cam0/image_raw_clean /cam1/image_raw_clean > "$OUT/play.log" 2>&1

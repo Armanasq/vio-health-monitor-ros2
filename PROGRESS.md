@@ -47,3 +47,14 @@
 - Dev injection run (V1_02, dev seed 99, NOT part of the evaluation): 4 s 70% frame drop, 4 s blur, 2 s blackout -> OpenVINS stereo
   barely degraded (verr max 0.12 m/s vs 0.13 clean; ATE 0.049 -> 0.082 m). Short events do not produce failures on EuRoC.
   -> running two harsher dev runs (8 s events, full drop, freeze) to choose the injection magnitudes BEFORE pre-registration.
+
+## 17:20-17:55 Pre-registration and first calibration batch (failed -> fixed)
+- Two harsher dev runs (V1_01, V1_03; 8 s events, full drop, freeze): velocity error ramps to 0.3-0.6 m/s, RPE 1 s up to 1 m,
+  ATE 0.75-1.17 m, but the estimator's tilt error vs GT stayed < 1.4 deg (figs/dev/). Injection magnitudes fixed from this:
+  durations {1,2,4,8} s, drop p=1, blur 35-60 px, contrast 0.05.
+- **PREREGISTRATION.md committed (260f4a5)** before any evaluation run; calibration = V1 (seen in dev), test = MH + V2 (unseen).
+- First calibration batch (5 parallel): clean V1_03 diverged (ATE 65 m), clean V1_02 0.092 m vs 0.049 m in the smoke run.
+  Root cause: under parallel start-up the bag began before the injector/OpenVINS had subscribed; the first ~5 s of
+  images were lost (injector log 1601 vs 1710 frames, no gaps afterwards) and OpenVINS initialised mid-motion.
+  Fix: `scripts/wait_graph.py` blocks until all subscriptions exist; 3 parallel runs. All V1 runs deleted and re-run.
+  (This is a pipeline bug, not a change to the pre-registered analysis.)

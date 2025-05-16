@@ -35,7 +35,7 @@ def load(kinds=KINDS, root=None):
 
 def col(T, k):
     x = T[k].astype(float) if k in T.dtype.names else np.full(len(T), np.nan)
-    return np.where(np.isfinite(x), x, -np.inf)
+    return np.where(np.isfinite(x), x, -1e300)  # NaN = never flagged (finite for sklearn)
 
 
 def stack(runs, k):
@@ -51,7 +51,7 @@ def clusters(runs):
 
 
 def conformal_threshold(x, alpha=ALPHA):
-    x = np.sort(x[np.isfinite(x)])
+    x = np.sort(x[np.isfinite(x)])  # includes the -1e300 NaN-placeholders (healthy, never above)
     n = len(x)
     k = int(np.ceil((n + 1) * (1 - alpha)))
     return float(x[min(k, n) - 1])

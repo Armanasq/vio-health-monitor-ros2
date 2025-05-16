@@ -58,3 +58,17 @@
   images were lost (injector log 1601 vs 1710 frames, no gaps afterwards) and OpenVINS initialised mid-motion.
   Fix: `scripts/wait_graph.py` blocks until all subscriptions exist; 3 parallel runs. All V1 runs deleted and re-run.
   (This is a pipeline bug, not a change to the pre-registered analysis.)
+
+## 17:55-18:45 Calibration runs done; waiting on MH/V2 download (server throttled to ~1-5 MB/s)
+- V1 calibration batch re-run with the graph-ready wait: clean ATE (posyaw) V1_01 0.056, V1_02 0.056, V1_03 0.063 m; repeat clean
+  runs 0.064 / 0.049 / 0.055 m (run-to-run spread ~0.01 m, OpenVINS is multi-threaded). Injected seed1 0.52/0.20/0.17 m, seed2 0.32/0.57/0.54 m.
+  All frame pairs reached the injector (2913/1711/2150).
+- Offline replay of the monitor core reproduces the online log (max |diff| RIANN 0.004 deg, VQF 0.046 deg — 14 of 17100 IMU msgs were
+  dropped online by the best-effort IMU subscription; cov/spectral identical). Two precision bugs fixed (CSV float formatting of
+  1.4e9 s stamps with %.9g/%.10g lost sub-second resolution in offline/table files; online logs were unaffected).
+- Calibration-set (in-sample, descriptive) AUROCs: cov_v 0.99, cov_p 0.98, dcov_p 0.89, neg_nfeat_slam 0.89, tilt_* 0.55-0.64,
+  spec_p10 0.58, oracle tilt_est_gt 0.41 (the estimator tilt error is NOT larger when velocity degrades).
+- Added positive control (`scripts/positive_control.py`, descriptive, after pre-registration): rotate the recorded OpenVINS
+  attitude by a tilt fault for 5 s; with the pre-registered 1.5 % thresholds (RIANN 2.49 deg) detection is 8/15/23/54/92 % for
+  0.5/1/2/3/5 deg faults (V1 clean runs only so far). The monitor works when the tilt is actually wrong (>= 3-5 deg).
+- Verified (arXiv abs pages via curl): TLIO (Liu et al. 2020, arXiv 2007.01867), X-ICP (Tuna et al. 2022, arXiv 2211.16335).

@@ -1,4 +1,114 @@
 {
+ "MH_01_easy": {
+  "start_offset_s": 40,
+  "t0_ns": 1403636579763555584,
+  "gyro_bias_preflight": [
+   -0.028145,
+   0.017321,
+   0.065916
+  ],
+  "gyro_std_preflight": [
+   0.06746,
+   0.22756,
+   0.0782
+  ],
+  "gt_file": "data/euroc/MH_01_easy/mav0/state_groundtruth_estimate0/data.csv",
+  "gt_sha256": "aae2d7c5684724c8afe364d2fd8499a6ed77a9169adf03736531f67d8e7b2117",
+  "imu_sha256": "226470999dc8ba758c838982fd7eb2bc9f3f2b489e85a38d0ecf8b9d40785a5b",
+  "gt_bias_w_mean": [
+   -0.003206,
+   0.021307,
+   0.078393
+  ]
+ },
+ "MH_02_easy": {
+  "start_offset_s": 35,
+  "t0_ns": 1403636858651666432,
+  "gyro_bias_preflight": [
+   -0.072157,
+   -0.066693,
+   0.083612
+  ],
+  "gyro_std_preflight": [
+   0.07377,
+   0.18203,
+   0.07137
+  ],
+  "gt_file": "data/euroc/MH_02_easy/mav0/state_groundtruth_estimate0/data.csv",
+  "gt_sha256": "f49666ad4991c80bc467fc05e6d250cec7e28fbd05c1643402298e67438f754f",
+  "imu_sha256": "7add4feaa342c6b6874996058b6b5679d908eca25b7e063eae46fec49558cc8e",
+  "gt_bias_w_mean": [
+   -0.002539,
+   0.021179,
+   0.077151
+  ]
+ },
+ "MH_03_medium": {
+  "start_offset_s": 5,
+  "t0_ns": 1403637130538319104,
+  "gyro_bias_preflight": [
+   -0.002131,
+   0.020263,
+   0.077161
+  ],
+  "gyro_std_preflight": [
+   0.01807,
+   0.01636,
+   0.02323
+  ],
+  "gt_file": "data/euroc/MH_03_medium/mav0/state_groundtruth_estimate0/data.csv",
+  "gt_sha256": "7e52fd28088b0d428509cc365fbb44ed5d910e5174ac155e1d987923c056000f",
+  "imu_sha256": "5defd7c9770344df34ebbd5805264341f8a4920c13a22e1b9ef8607168cad02e",
+  "gt_bias_w_mean": [
+   -0.002577,
+   0.021279,
+   0.076838
+  ]
+ },
+ "MH_04_difficult": {
+  "start_offset_s": 10,
+  "t0_ns": 1403638127245096960,
+  "gyro_bias_preflight": [
+   0.000159,
+   0.031013,
+   0.087493
+  ],
+  "gyro_std_preflight": [
+   0.03099,
+   0.05363,
+   0.08936
+  ],
+  "gt_file": "data/euroc/MH_04_difficult/mav0/state_groundtruth_estimate0/data.csv",
+  "gt_sha256": "c13de3d5ba9ead60688505d4773286c290fa642264943c88aa182d0eac9f4960",
+  "imu_sha256": "330c25e4532c1f27853d0eeee06968d5c4c00c16be1187fdcfd909cfe060360c",
+  "gt_bias_w_mean": [
+   -0.002137,
+   0.021066,
+   0.076648
+  ]
+ },
+ "MH_05_difficult": {
+  "start_offset_s": 5,
+  "t0_ns": 1403638518077829376,
+  "gyro_bias_preflight": [
+   -0.001976,
+   0.020207,
+   0.077955
+  ],
+  "gyro_std_preflight": [
+   0.00195,
+   0.00277,
+   0.00251
+  ],
+  "gt_file": "data/euroc/MH_05_difficult/mav0/state_groundtruth_estimate0/data.csv",
+  "gt_sha256": "da13e5dcb3d5fc2f12c4e8bfae10dd380d765150be3312f989b0bc5550965451",
+  "imu_sha256": "e6498fb86f0b618abb07b256b1822957bb4bcf158d07cc82d3b43ca8166ec004",
+  "gt_bias_w_mean": [
+   -0.001806,
+   0.020944,
+   0.076871
+  ]
+ },
  "V1_01_easy": {
   "start_offset_s": 0,
   "t0_ns": 1403715273262142976,

@@ -1,0 +1,30 @@
+{
+ "sequence": "MH_04_difficult",
+ "t0_ns": 1403638127245096960,
+ "seed": 2,
+ "bag_start_offset_s": 10,
+ "sequence_duration_s": 101.60000000000001,
+ "events": [
+  {
+   "id": 0,
+   "type": "drop",
+   "t_start": 36.916,
+   "duration": 8.0,
+   "p_drop": 1.0
+  },
+  {
+   "id": 1,
+   "type": "freeze",
+   "t_start": 59.86,
+   "duration": 2.0
+  },
+  {
+   "id": 2,
+   "type": "lowcontrast",
+   "t_start": 77.103,
+   "duration": 8.0,
+   "contrast": 0.05,
+   "noise_std": 6.0
+  }
+ ]
+}

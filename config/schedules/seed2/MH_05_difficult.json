@@ -2,13 +2,13 @@
  "sequence": "MH_05_difficult",
  "t0_ns": 1403638518077829376,
  "seed": 2,
- "bag_start_offset_s": 5,
+ "bag_start_offset_s": 14,
  "sequence_duration_s": 113.60000000000001,
  "events": [
   {
    "id": 0,
    "type": "lowcontrast",
-   "t_start": 31.176,
+   "t_start": 40.176,
    "duration": 8.0,
    "contrast": 0.05,
    "noise_std": 6.0
@@ -16,29 +16,23 @@
   {
    "id": 1,
    "type": "drop",
-   "t_start": 51.35,
+   "t_start": 60.35,
    "duration": 1.0,
    "p_drop": 1.0
   },
   {
    "id": 2,
    "type": "freeze",
-   "t_start": 66.131,
+   "t_start": 75.131,
    "duration": 1.0
   },
   {
    "id": 3,
    "type": "blur",
-   "t_start": 82.912,
+   "t_start": 91.912,
    "duration": 2.0,
    "length_px": 50,
    "angle_deg": 58.6
-  },
-  {
-   "id": 4,
-   "type": "blackout",
-   "t_start": 98.001,
-   "duration": 2.0
   }
  ]
 }

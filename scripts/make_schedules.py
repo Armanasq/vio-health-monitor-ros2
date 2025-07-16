@@ -10,7 +10,7 @@ import sys
 
 import numpy as np
 
-SEQS = {'MH_01_easy': 40, 'MH_02_easy': 35, 'MH_03_medium': 5, 'MH_04_difficult': 10, 'MH_05_difficult': 5,
+SEQS = {'MH_01_easy': 40, 'MH_02_easy': 35, 'MH_03_medium': 5, 'MH_04_difficult': 10, 'MH_05_difficult': 14,
         'V1_01_easy': 0, 'V1_02_medium': 0, 'V1_03_difficult': 0, 'V2_01_easy': 0, 'V2_02_medium': 0,
         'V2_03_difficult': 0}  # bag start offsets from OpenVINS' run_ros_eth.sh
 TYPES = ['blackout', 'blur', 'lowcontrast', 'drop', 'freeze']

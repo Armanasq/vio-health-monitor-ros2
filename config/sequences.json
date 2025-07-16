@@ -88,7 +88,7 @@
   ]
  },
  "MH_05_difficult": {
-  "start_offset_s": 5,
+  "start_offset_s": 14,
   "t0_ns": 1403638518077829376,
   "gyro_bias_preflight": [
    -0.001976,

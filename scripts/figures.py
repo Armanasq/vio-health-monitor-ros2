@@ -48,7 +48,7 @@ def auroc_fig(ev):
     fig.savefig(f'{R}/figs/auroc_test.png', dpi=150)
 
 
-def physics_fig(ex):
+def physics_fig(ex, thr):
     ph = ex['physics']
     ev = ph['outage_events']
     if not ev:
@@ -56,9 +56,9 @@ def physics_fig(ex):
     fig, ax = plt.subplots(figsize=(5.2, 4))
     x = [e['implied_tilt_deg'] for e in ev]
     y = [e['est_tilt_err_max_deg'] for e in ev]
-    ax.plot(x, y, 'o', color='#2a78d6', ms=6, mec='#fcfcfb', mew=1.2, label='8 s / 4 s drop + blackout events')
-    p95 = ph['reference_noise_clean_deg']['tilt_riann']['p95']
-    ax.axhline(p95, color='#eb6834', lw=2, label=f'RIANN−estimator disagreement, clean runs, p95 = {p95:.2f}°')
+    ax.plot(x, y, 'o', color='#2a78d6', ms=6, mec='#fcfcfb', mew=1.2, label='4-8 s drop/blackout events (all runs)')
+    p95 = thr
+    ax.axhline(p95, color='#eb6834', lw=2, label=f'pre-registered tilt_riann threshold = {p95:.2f}° (1.5 % FAR, calib. clean)')
     lim = max(max(x), max(y), p95) * 1.15
     ax.plot([0, lim], [0, lim], color='#9b9a94', lw=0.8, ls=':', label='y = x')
     ax.set_xlim(0, lim)
@@ -99,7 +99,7 @@ def main():
     auroc_fig(ev)
     delay_fig(ev)
     if os.path.exists(f'{R}/results/analysis_extra.json'):
-        physics_fig(json.load(open(f'{R}/results/analysis_extra.json')))
+        physics_fig(json.load(open(f'{R}/results/analysis_extra.json')), ev['thresholds']['tilt_riann'])
     for run in sys.argv[1:]:  # example time series
         subprocess.run([sys.executable, f'{R}/scripts/plot_run.py', f'{R}/runs/{run}',
                         f'{R}/figs/timeseries_{run.replace("/", "_")}.png'], check=True)

@@ -1,0 +1,322 @@
+[
+ {
+  "kind": "clean",
+  "seq": "MH_01_easy",
+  "imu_received": 28737,
+  "imu_available": 28820,
+  "lost_frac": 0.002879944482997887,
+  "imu_cb_us_mean": 1119.2246324946943,
+  "imu_cb_us_p99": 2029.7169600010534,
+  "odom_cb_us_mean": 576.4182825750996
+ },
+ {
+  "kind": "clean",
+  "seq": "MH_02_easy",
+  "imu_received": 23351,
+  "imu_available": 23400,
+  "lost_frac": 0.002094017094017131,
+  "imu_cb_us_mean": 1176.6579323369422,
+  "imu_cb_us_p99": 2118.520000000679,
+  "odom_cb_us_mean": 598.238114842708
+ },
+ {
+  "kind": "clean",
+  "seq": "MH_03_medium",
+  "imu_received": 25932,
+  "imu_available": 26008,
+  "lost_frac": 0.0029221777914487657,
+  "imu_cb_us_mean": 1115.2861739934986,
+  "imu_cb_us_p99": 1971.486350000972,
+  "odom_cb_us_mean": 572.9628465102038
+ },
+ {
+  "kind": "clean",
+  "seq": "MH_04_difficult",
+  "imu_received": 18291,
+  "imu_available": 18320,
+  "lost_frac": 0.0015829694323143961,
+  "imu_cb_us_mean": 1166.1529371275292,
+  "imu_cb_us_p99": 2043.7350000008773,
+  "odom_cb_us_mean": 574.8446836885932
+ },
+ {
+  "kind": "clean",
+  "seq": "MH_05_difficult",
+  "imu_received": 19892,
+  "imu_available": 19921,
+  "lost_frac": 0.0014557502133426548,
+  "imu_cb_us_mean": 1267.438328473752,
+  "imu_cb_us_p99": 2187.2129399960904,
+  "odom_cb_us_mean": 623.6948177585497
+ },
+ {
+  "kind": "clean",
+  "seq": "V1_01_easy",
+  "imu_received": 29064,
+  "imu_available": 29120,
+  "lost_frac": 0.0019230769230769162,
+  "imu_cb_us_mean": 994.3711606798993,
+  "imu_cb_us_p99": 1845.5244400021793,
+  "odom_cb_us_mean": 508.13446806993124
+ },
+ {
+  "kind": "clean",
+  "seq": "V1_02_medium",
+  "imu_received": 17086,
+  "imu_available": 17100,
+  "lost_frac": 0.0008187134502923854,
+  "imu_cb_us_mean": 1051.624091302824,
+  "imu_cb_us_p99": 1944.1605499990196,
+  "odom_cb_us_mean": 536.3652019618715
+ },
+ {
+  "kind": "clean",
+  "seq": "V1_03_difficult",
+  "imu_received": 21434,
+  "imu_available": 21500,
+  "lost_frac": 0.0030697674418604937,
+  "imu_cb_us_mean": 1020.9142000559476,
+  "imu_cb_us_p99": 1887.2075999994918,
+  "odom_cb_us_mean": 524.8006190072687
+ },
+ {
+  "kind": "clean_rep",
+  "seq": "MH_01_easy",
+  "imu_received": 28726,
+  "imu_available": 28820,
+  "lost_frac": 0.0032616238723108815,
+  "imu_cb_us_mean": 1101.839379447163,
+  "imu_cb_us_p99": 1946.4399999939985,
+  "odom_cb_us_mean": 548.3580909548538
+ },
+ {
+  "kind": "clean_rep",
+  "seq": "MH_02_easy",
+  "imu_received": 23313,
+  "imu_available": 23400,
+  "lost_frac": 0.003717948717948727,
+  "imu_cb_us_mean": 1130.389871059063,
+  "imu_cb_us_p99": 2005.4343199981886,
+  "odom_cb_us_mean": 560.3375082236096
+ },
+ {
+  "kind": "clean_rep",
+  "seq": "MH_03_medium",
+  "imu_received": 25942,
+  "imu_available": 26008,
+  "lost_frac": 0.002537680713626589,
+  "imu_cb_us_mean": 1065.8591432426156,
+  "imu_cb_us_p99": 1946.8637999955265,
+  "odom_cb_us_mean": 522.7023619270551
+ },
+ {
+  "kind": "clean_rep",
+  "seq": "MH_04_difficult",
+  "imu_received": 18278,
+  "imu_available": 18320,
+  "lost_frac": 0.0022925764192139875,
+  "imu_cb_us_mean": 935.3827286354732,
+  "imu_cb_us_p99": 1835.381570003278,
+  "odom_cb_us_mean": 459.02196270788977
+ },
+ {
+  "kind": "clean_rep",
+  "seq": "MH_05_difficult",
+  "imu_received": 19891,
+  "imu_available": 19921,
+  "lost_frac": 0.0015059484965613823,
+  "imu_cb_us_mean": 1232.6604522146035,
+  "imu_cb_us_p99": 2138.956599998918,
+  "odom_cb_us_mean": 583.9274135130605
+ },
+ {
+  "kind": "clean_rep",
+  "seq": "V1_01_easy",
+  "imu_received": 29081,
+  "imu_available": 29120,
+  "lost_frac": 0.001339285714285765,
+  "imu_cb_us_mean": 936.9383085176031,
+  "imu_cb_us_p99": 1839.0958000033213,
+  "odom_cb_us_mean": 465.20459375895706
+ },
+ {
+  "kind": "clean_rep",
+  "seq": "V1_02_medium",
+  "imu_received": 17052,
+  "imu_available": 17100,
+  "lost_frac": 0.0028070175438597023,
+  "imu_cb_us_mean": 1007.9255310227436,
+  "imu_cb_us_p99": 1844.6304499991545,
+  "odom_cb_us_mean": 516.1132842412591
+ },
+ {
+  "kind": "clean_rep",
+  "seq": "V1_03_difficult",
+  "imu_received": 21448,
+  "imu_available": 21500,
+  "lost_frac": 0.0024186046511628367,
+  "imu_cb_us_mean": 1051.253007832881,
+  "imu_cb_us_p99": 1969.409379999191,
+  "odom_cb_us_mean": 529.8387941029912
+ },
+ {
+  "kind": "seed1",
+  "seq": "MH_01_easy",
+  "imu_received": 28722,
+  "imu_available": 28820,
+  "lost_frac": 0.003400416377515647,
+  "imu_cb_us_mean": 1120.5764274771686,
+  "imu_cb_us_p99": 1928.908790002098,
+  "odom_cb_us_mean": 582.4520423633942
+ },
+ {
+  "kind": "seed1",
+  "seq": "MH_02_easy",
+  "imu_received": 23332,
+  "imu_available": 23400,
+  "lost_frac": 0.0029059829059828735,
+  "imu_cb_us_mean": 1166.1543383764658,
+  "imu_cb_us_p99": 2077.879730000232,
+  "odom_cb_us_mean": 576.8438892532865
+ },
+ {
+  "kind": "seed1",
+  "seq": "MH_03_medium",
+  "imu_received": 25932,
+  "imu_available": 26008,
+  "lost_frac": 0.0029221777914487657,
+  "imu_cb_us_mean": 1225.192826006503,
+  "imu_cb_us_p99": 2159.4441300013023,
+  "odom_cb_us_mean": 629.8314021856708
+ },
+ {
+  "kind": "seed1",
+  "seq": "MH_04_difficult",
+  "imu_received": 18237,
+  "imu_available": 18320,
+  "lost_frac": 0.0045305676855895705,
+  "imu_cb_us_mean": 1129.9706596479848,
+  "imu_cb_us_p99": 2083.6264800004747,
+  "odom_cb_us_mean": 572.4407172036939
+ },
+ {
+  "kind": "seed1",
+  "seq": "MH_05_difficult",
+  "imu_received": 19890,
+  "imu_available": 19921,
+  "lost_frac": 0.0015561467797801098,
+  "imu_cb_us_mean": 1195.8165373554732,
+  "imu_cb_us_p99": 2154.9736900006437,
+  "odom_cb_us_mean": 637.3089723320035
+ },
+ {
+  "kind": "seed1",
+  "seq": "V1_01_easy",
+  "imu_received": 29041,
+  "imu_available": 29120,
+  "lost_frac": 0.002712912087912134,
+  "imu_cb_us_mean": 1007.7639940084562,
+  "imu_cb_us_p99": 1884.2260000049273,
+  "odom_cb_us_mean": 506.79720308980257
+ },
+ {
+  "kind": "seed1",
+  "seq": "V1_02_medium",
+  "imu_received": 17058,
+  "imu_available": 17100,
+  "lost_frac": 0.002456140350877156,
+  "imu_cb_us_mean": 1013.0413790596609,
+  "imu_cb_us_p99": 1924.587040002628,
+  "odom_cb_us_mean": 509.4249955265456
+ },
+ {
+  "kind": "seed1",
+  "seq": "V1_03_difficult",
+  "imu_received": 21440,
+  "imu_available": 21500,
+  "lost_frac": 0.0027906976744186407,
+  "imu_cb_us_mean": 1037.6054733675458,
+  "imu_cb_us_p99": 1932.6934499988743,
+  "odom_cb_us_mean": 521.7691432208625
+ },
+ {
+  "kind": "seed2",
+  "seq": "MH_01_easy",
+  "imu_received": 28725,
+  "imu_available": 28820,
+  "lost_frac": 0.003296321998612073,
+  "imu_cb_us_mean": 1138.0845747258918,
+  "imu_cb_us_p99": 2093.264719994465,
+  "odom_cb_us_mean": 579.4926372753444
+ },
+ {
+  "kind": "seed2",
+  "seq": "MH_02_easy",
+  "imu_received": 23323,
+  "imu_available": 23400,
+  "lost_frac": 0.003290598290598301,
+  "imu_cb_us_mean": 1185.38631398193,
+  "imu_cb_us_p99": 2050.2099199989484,
+  "odom_cb_us_mean": 578.3539630977025
+ },
+ {
+  "kind": "seed2",
+  "seq": "MH_03_medium",
+  "imu_received": 25944,
+  "imu_available": 26008,
+  "lost_frac": 0.0024607812980621535,
+  "imu_cb_us_mean": 1114.9731581868696,
+  "imu_cb_us_p99": 1990.5184400006701,
+  "odom_cb_us_mean": 553.9262438020075
+ },
+ {
+  "kind": "seed2",
+  "seq": "MH_04_difficult",
+  "imu_received": 18236,
+  "imu_available": 18320,
+  "lost_frac": 0.004585152838427975,
+  "imu_cb_us_mean": 1102.3032594867345,
+  "imu_cb_us_p99": 1977.0895499992232,
+  "odom_cb_us_mean": 560.7629526172054
+ },
+ {
+  "kind": "seed2",
+  "seq": "MH_05_difficult",
+  "imu_received": 19891,
+  "imu_available": 19921,
+  "lost_frac": 0.0015059484965613823,
+  "imu_cb_us_mean": 1176.0780436880984,
+  "imu_cb_us_p99": 2068.3001999994835,
+  "odom_cb_us_mean": 599.2134530437705
+ },
+ {
+  "kind": "seed2",
+  "seq": "V1_01_easy",
+  "imu_received": 29050,
+  "imu_available": 29120,
+  "lost_frac": 0.0024038461538461453,
+  "imu_cb_us_mean": 1041.6393615490658,
+  "imu_cb_us_p99": 1885.0205400052016,
+  "odom_cb_us_mean": 513.6292451485645
+ },
+ {
+  "kind": "seed2",
+  "seq": "V1_02_medium",
+  "imu_received": 17046,
+  "imu_available": 17100,
+  "lost_frac": 0.0031578947368421373,
+  "imu_cb_us_mean": 1033.0362868708253,
+  "imu_cb_us_p99": 1879.118200000461,
+  "odom_cb_us_mean": 501.50910970909115
+ },
+ {
+  "kind": "seed2",
+  "seq": "V1_03_difficult",
+  "imu_received": 21458,
+  "imu_available": 21500,
+  "lost_frac": 0.0019534883720929708,
+  "imu_cb_us_mean": 950.5124112219376,
+  "imu_cb_us_p99": 1888.5343499984942,
+  "odom_cb_us_mean": 485.913983160122
+ }
+]

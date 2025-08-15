@@ -20,7 +20,7 @@ from evaluate import CALIB, col, conformal_threshold, load  # noqa: E402
 from runio import read_rec  # noqa: E402
 
 REFS = ['mahony', 'vqf', 'riann', 'tg_dcm']
-MAGS = [0.5, 1.0, 2.0, 3.0, 5.0]
+MAGS = [0.0, 0.5, 1.0, 2.0, 3.0, 5.0]  # 0.0 = no fault: false-alarm baseline of the same windows
 HOLD, EVERY = 5.0, 20.0
 
 

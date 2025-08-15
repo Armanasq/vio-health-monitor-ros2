@@ -1,0 +1,319 @@
+runs/clean/MH_01_easy MH_01_easy MH_01_easy rc=0 
+runs/clean/MH_01_easy MH_01_easy MH_01_easy rc=0 
+runs/clean/MH_01_easy MH_01_easy same rc=0 
+runs/clean/MH_01_easy MH_01_easy dec2 rc=0 
+runs/clean/MH_01_easy MH_01_easy dec4 rc=0 
+runs/clean/MH_01_easy MH_01_easy rawbias rc=0 
+runs/clean/MH_01_easy MH_01_easy gtbias rc=0 
+runs/clean/MH_02_easy MH_02_easy MH_02_easy rc=0 
+runs/clean/MH_02_easy MH_02_easy MH_02_easy rc=0 
+runs/clean/MH_02_easy MH_02_easy same rc=0 
+runs/clean/MH_02_easy MH_02_easy dec2 rc=0 
+runs/clean/MH_02_easy MH_02_easy dec4 rc=0 
+runs/clean/MH_02_easy MH_02_easy rawbias rc=0 
+runs/clean/MH_02_easy MH_02_easy gtbias rc=0 
+runs/clean/MH_03_medium MH_03_medium MH_03_medium rc=0 
+runs/clean/MH_03_medium MH_03_medium MH_03_medium rc=0 
+runs/clean/MH_03_medium MH_03_medium same rc=0 
+runs/clean/MH_03_medium MH_03_medium dec2 rc=0 
+runs/clean/MH_03_medium MH_03_medium dec4 rc=0 
+runs/clean/MH_03_medium MH_03_medium rawbias rc=0 
+runs/clean/MH_03_medium MH_03_medium gtbias rc=0 
+runs/clean/MH_04_difficult MH_04_difficult MH_04_difficult rc=0 
+runs/clean/MH_04_difficult MH_04_difficult MH_04_difficult rc=0 
+runs/clean/MH_04_difficult MH_04_difficult same rc=0 
+runs/clean/MH_04_difficult MH_04_difficult dec2 rc=0 
+runs/clean/MH_04_difficult MH_04_difficult dec4 rc=0 
+runs/clean/MH_04_difficult MH_04_difficult rawbias rc=0 
+runs/clean/MH_04_difficult MH_04_difficult gtbias rc=0 
+runs/clean/MH_05_difficult MH_05_difficult MH_05_difficult rc=0 
+runs/clean/MH_05_difficult MH_05_difficult MH_05_difficult rc=0 
+runs/clean/MH_05_difficult MH_05_difficult same rc=0 
+runs/clean/MH_05_difficult MH_05_difficult dec2 rc=0 
+runs/clean/MH_05_difficult MH_05_difficult dec4 rc=0 
+runs/clean/MH_05_difficult MH_05_difficult rawbias rc=0 
+runs/clean/MH_05_difficult MH_05_difficult gtbias rc=0 
+runs/clean/V1_01_easy V1_01_easy V1_01_easy rc=0 
+runs/clean/V1_01_easy V1_01_easy V1_01_easy rc=0 
+runs/clean/V1_01_easy V1_01_easy same rc=0 
+runs/clean/V1_01_easy V1_01_easy dec2 rc=0 
+runs/clean/V1_01_easy V1_01_easy dec4 rc=0 
+runs/clean/V1_01_easy V1_01_easy rawbias rc=0 
+runs/clean/V1_01_easy V1_01_easy gtbias rc=0 
+runs/clean/V1_02_medium V1_02_medium V1_02_medium rc=0 
+runs/clean/V1_02_medium V1_02_medium V1_02_medium rc=0 
+runs/clean/V1_02_medium V1_02_medium same rc=0 
+runs/clean/V1_02_medium V1_02_medium dec2 rc=0 
+runs/clean/V1_02_medium V1_02_medium dec4 rc=0 
+runs/clean/V1_02_medium V1_02_medium rawbias rc=0 
+runs/clean/V1_02_medium V1_02_medium gtbias rc=0 
+runs/clean/V1_03_difficult V1_03_difficult V1_03_difficult rc=0 
+runs/clean/V1_03_difficult V1_03_difficult V1_03_difficult rc=0 
+runs/clean/V1_03_difficult V1_03_difficult same rc=0 
+runs/clean/V1_03_difficult V1_03_difficult dec2 rc=0 
+runs/clean/V1_03_difficult V1_03_difficult dec4 rc=0 
+runs/clean/V1_03_difficult V1_03_difficult rawbias rc=0 
+runs/clean/V1_03_difficult V1_03_difficult gtbias rc=0 
+runs/clean_rep/MH_01_easy MH_01_easy MH_01_easy rc=0 
+runs/clean_rep/MH_01_easy MH_01_easy MH_01_easy rc=0 
+runs/clean_rep/MH_01_easy MH_01_easy same rc=0 
+runs/clean_rep/MH_01_easy MH_01_easy dec2 rc=0 
+runs/clean_rep/MH_01_easy MH_01_easy dec4 rc=0 
+runs/clean_rep/MH_01_easy MH_01_easy rawbias rc=0 
+runs/clean_rep/MH_01_easy MH_01_easy gtbias rc=0 
+runs/clean_rep/MH_02_easy MH_02_easy MH_02_easy rc=0 
+runs/clean_rep/MH_02_easy MH_02_easy MH_02_easy rc=0 
+runs/clean_rep/MH_02_easy MH_02_easy same rc=0 
+runs/clean_rep/MH_02_easy MH_02_easy dec2 rc=0 
+runs/clean_rep/MH_02_easy MH_02_easy dec4 rc=0 
+runs/clean_rep/MH_02_easy MH_02_easy rawbias rc=0 
+runs/clean_rep/MH_02_easy MH_02_easy gtbias rc=0 
+runs/clean_rep/MH_03_medium MH_03_medium MH_03_medium rc=0 
+runs/clean_rep/MH_03_medium MH_03_medium MH_03_medium rc=0 
+runs/clean_rep/MH_03_medium MH_03_medium same rc=0 
+runs/clean_rep/MH_03_medium MH_03_medium dec2 rc=0 
+runs/clean_rep/MH_03_medium MH_03_medium dec4 rc=0 
+runs/clean_rep/MH_03_medium MH_03_medium rawbias rc=0 
+runs/clean_rep/MH_03_medium MH_03_medium gtbias rc=0 
+runs/clean_rep/MH_04_difficult MH_04_difficult MH_04_difficult rc=0 
+runs/clean_rep/MH_04_difficult MH_04_difficult MH_04_difficult rc=0 
+runs/clean_rep/MH_04_difficult MH_04_difficult same rc=0 
+runs/clean_rep/MH_04_difficult MH_04_difficult dec2 rc=0 
+runs/clean_rep/MH_04_difficult MH_04_difficult dec4 rc=0 
+runs/clean_rep/MH_04_difficult MH_04_difficult rawbias rc=0 
+runs/clean_rep/MH_04_difficult MH_04_difficult gtbias rc=0 
+runs/clean_rep/MH_05_difficult MH_05_difficult MH_05_difficult rc=0 
+runs/clean_rep/MH_05_difficult MH_05_difficult MH_05_difficult rc=0 
+runs/clean_rep/MH_05_difficult MH_05_difficult same rc=0 
+runs/clean_rep/MH_05_difficult MH_05_difficult dec2 rc=0 
+runs/clean_rep/MH_05_difficult MH_05_difficult dec4 rc=0 
+runs/clean_rep/MH_05_difficult MH_05_difficult rawbias rc=0 
+runs/clean_rep/MH_05_difficult MH_05_difficult gtbias rc=0 
+runs/clean_rep/V1_01_easy V1_01_easy V1_01_easy rc=0 
+runs/clean_rep/V1_01_easy V1_01_easy V1_01_easy rc=0 
+runs/clean_rep/V1_01_easy V1_01_easy same rc=0 
+runs/clean_rep/V1_01_easy V1_01_easy dec2 rc=0 
+runs/clean_rep/V1_01_easy V1_01_easy dec4 rc=0 
+runs/clean_rep/V1_01_easy V1_01_easy rawbias rc=0 
+runs/clean_rep/V1_01_easy V1_01_easy gtbias rc=0 
+runs/clean_rep/V1_02_medium V1_02_medium V1_02_medium rc=0 
+runs/clean_rep/V1_02_medium V1_02_medium V1_02_medium rc=0 
+runs/clean_rep/V1_02_medium V1_02_medium same rc=0 
+runs/clean_rep/V1_02_medium V1_02_medium dec2 rc=0 
+runs/clean_rep/V1_02_medium V1_02_medium dec4 rc=0 
+runs/clean_rep/V1_02_medium V1_02_medium rawbias rc=0 
+runs/clean_rep/V1_02_medium V1_02_medium gtbias rc=0 
+runs/clean_rep/V1_03_difficult V1_03_difficult V1_03_difficult rc=0 
+runs/clean_rep/V1_03_difficult V1_03_difficult V1_03_difficult rc=0 
+runs/clean_rep/V1_03_difficult V1_03_difficult same rc=0 
+runs/clean_rep/V1_03_difficult V1_03_difficult dec2 rc=0 
+runs/clean_rep/V1_03_difficult V1_03_difficult dec4 rc=0 
+runs/clean_rep/V1_03_difficult V1_03_difficult rawbias rc=0 
+runs/clean_rep/V1_03_difficult V1_03_difficult gtbias rc=0 
+runs/seed1/MH_01_easy MH_01_easy MH_01_easy rc=0 
+runs/seed1/MH_01_easy MH_01_easy MH_01_easy rc=0 
+runs/seed1/MH_01_easy MH_01_easy same rc=0 
+runs/seed1/MH_01_easy MH_01_easy dec2 rc=0 
+runs/seed1/MH_01_easy MH_01_easy dec4 rc=0 
+runs/seed1/MH_01_easy MH_01_easy rawbias rc=0 
+runs/seed1/MH_01_easy MH_01_easy gtbias rc=0 
+runs/seed1/MH_02_easy MH_02_easy MH_02_easy rc=0 
+runs/seed1/MH_02_easy MH_02_easy MH_02_easy rc=0 
+runs/seed1/MH_02_easy MH_02_easy same rc=0 
+runs/seed1/MH_02_easy MH_02_easy dec2 rc=0 
+runs/seed1/MH_02_easy MH_02_easy dec4 rc=0 
+runs/seed1/MH_02_easy MH_02_easy rawbias rc=0 
+runs/seed1/MH_02_easy MH_02_easy gtbias rc=0 
+runs/seed1/MH_03_medium MH_03_medium MH_03_medium rc=0 
+runs/seed1/MH_03_medium MH_03_medium MH_03_medium rc=0 
+runs/seed1/MH_03_medium MH_03_medium same rc=0 
+runs/seed1/MH_03_medium MH_03_medium dec2 rc=0 
+runs/seed1/MH_03_medium MH_03_medium dec4 rc=0 
+runs/seed1/MH_03_medium MH_03_medium rawbias rc=0 
+runs/seed1/MH_03_medium MH_03_medium gtbias rc=0 
+runs/seed1/MH_04_difficult MH_04_difficult MH_04_difficult rc=0 
+runs/seed1/MH_04_difficult MH_04_difficult MH_04_difficult rc=0 
+runs/seed1/MH_04_difficult MH_04_difficult same rc=0 
+runs/seed1/MH_04_difficult MH_04_difficult dec2 rc=0 
+runs/seed1/MH_04_difficult MH_04_difficult dec4 rc=0 
+runs/seed1/MH_04_difficult MH_04_difficult rawbias rc=0 
+runs/seed1/MH_04_difficult MH_04_difficult gtbias rc=0 
+runs/seed1/MH_05_difficult MH_05_difficult MH_05_difficult rc=0 
+runs/seed1/MH_05_difficult MH_05_difficult MH_05_difficult rc=0 
+runs/seed1/MH_05_difficult MH_05_difficult same rc=0 
+runs/seed1/MH_05_difficult MH_05_difficult dec2 rc=0 
+runs/seed1/MH_05_difficult MH_05_difficult dec4 rc=0 
+runs/seed1/MH_05_difficult MH_05_difficult rawbias rc=0 
+runs/seed1/MH_05_difficult MH_05_difficult gtbias rc=0 
+runs/seed1/V1_01_easy V1_01_easy V1_01_easy rc=0 
+runs/seed1/V1_01_easy V1_01_easy V1_01_easy rc=0 
+runs/seed1/V1_01_easy V1_01_easy same rc=0 
+runs/seed1/V1_01_easy V1_01_easy dec2 rc=0 
+runs/seed1/V1_01_easy V1_01_easy dec4 rc=0 
+runs/seed1/V1_01_easy V1_01_easy rawbias rc=0 
+runs/seed1/V1_01_easy V1_01_easy gtbias rc=0 
+runs/seed1/V1_02_medium V1_02_medium V1_02_medium rc=0 
+runs/seed1/V1_02_medium V1_02_medium V1_02_medium rc=0 
+runs/seed1/V1_02_medium V1_02_medium same rc=0 
+runs/seed1/V1_02_medium V1_02_medium dec2 rc=0 
+runs/seed1/V1_02_medium V1_02_medium dec4 rc=0 
+runs/seed1/V1_02_medium V1_02_medium rawbias rc=0 
+runs/seed1/V1_02_medium V1_02_medium gtbias rc=0 
+runs/seed1/V1_03_difficult V1_03_difficult V1_03_difficult rc=0 
+runs/seed1/V1_03_difficult V1_03_difficult V1_03_difficult rc=0 
+runs/seed1/V1_03_difficult V1_03_difficult same rc=0 
+runs/seed1/V1_03_difficult V1_03_difficult dec2 rc=0 
+runs/seed1/V1_03_difficult V1_03_difficult dec4 rc=0 
+runs/seed1/V1_03_difficult V1_03_difficult rawbias rc=0 
+runs/seed1/V1_03_difficult V1_03_difficult gtbias rc=0 
+runs/seed2/MH_01_easy MH_01_easy MH_01_easy rc=0 
+runs/seed2/MH_01_easy MH_01_easy MH_01_easy rc=0 
+runs/seed2/MH_01_easy MH_01_easy same rc=0 
+runs/seed2/MH_01_easy MH_01_easy dec2 rc=0 
+runs/seed2/MH_01_easy MH_01_easy dec4 rc=0 
+runs/seed2/MH_01_easy MH_01_easy rawbias rc=0 
+runs/seed2/MH_01_easy MH_01_easy gtbias rc=0 
+runs/seed2/MH_02_easy MH_02_easy MH_02_easy rc=0 
+runs/seed2/MH_02_easy MH_02_easy MH_02_easy rc=0 
+runs/seed2/MH_02_easy MH_02_easy same rc=0 
+runs/seed2/MH_02_easy MH_02_easy dec2 rc=0 
+runs/seed2/MH_02_easy MH_02_easy dec4 rc=0 
+runs/seed2/MH_02_easy MH_02_easy rawbias rc=0 
+runs/seed2/MH_02_easy MH_02_easy gtbias rc=0 
+runs/seed2/MH_03_medium MH_03_medium MH_03_medium rc=0 
+runs/seed2/MH_03_medium MH_03_medium MH_03_medium rc=0 
+runs/seed2/MH_03_medium MH_03_medium same rc=0 
+runs/seed2/MH_03_medium MH_03_medium dec2 rc=0 
+runs/seed2/MH_03_medium MH_03_medium dec4 rc=0 
+runs/seed2/MH_03_medium MH_03_medium rawbias rc=0 
+runs/seed2/MH_03_medium MH_03_medium gtbias rc=0 
+runs/seed2/MH_04_difficult MH_04_difficult MH_04_difficult rc=0 
+runs/seed2/MH_04_difficult MH_04_difficult MH_04_difficult rc=0 
+runs/seed2/MH_04_difficult MH_04_difficult same rc=0 
+runs/seed2/MH_04_difficult MH_04_difficult dec2 rc=0 
+runs/seed2/MH_04_difficult MH_04_difficult dec4 rc=0 
+runs/seed2/MH_04_difficult MH_04_difficult rawbias rc=0 
+runs/seed2/MH_04_difficult MH_04_difficult gtbias rc=0 
+runs/seed2/MH_05_difficult MH_05_difficult MH_05_difficult rc=0 
+runs/seed2/MH_05_difficult MH_05_difficult MH_05_difficult rc=0 
+runs/seed2/MH_05_difficult MH_05_difficult same rc=0 
+runs/seed2/MH_05_difficult MH_05_difficult dec2 rc=0 
+runs/seed2/MH_05_difficult MH_05_difficult dec4 rc=0 
+runs/seed2/MH_05_difficult MH_05_difficult rawbias rc=0 
+runs/seed2/MH_05_difficult MH_05_difficult gtbias rc=0 
+runs/seed2/V1_01_easy V1_01_easy V1_01_easy rc=0 
+runs/seed2/V1_01_easy V1_01_easy V1_01_easy rc=0 
+runs/seed2/V1_01_easy V1_01_easy same rc=0 
+runs/seed2/V1_01_easy V1_01_easy dec2 rc=0 
+runs/seed2/V1_01_easy V1_01_easy dec4 rc=0 
+runs/seed2/V1_01_easy V1_01_easy rawbias rc=0 
+runs/seed2/V1_01_easy V1_01_easy gtbias rc=0 
+runs/seed2/V1_02_medium V1_02_medium V1_02_medium rc=0 
+runs/seed2/V1_02_medium V1_02_medium V1_02_medium rc=0 
+runs/seed2/V1_02_medium V1_02_medium same rc=0 
+runs/seed2/V1_02_medium V1_02_medium dec2 rc=0 
+runs/seed2/V1_02_medium V1_02_medium dec4 rc=0 
+runs/seed2/V1_02_medium V1_02_medium rawbias rc=0 
+runs/seed2/V1_02_medium V1_02_medium gtbias rc=0 
+runs/seed2/V1_03_difficult V1_03_difficult V1_03_difficult rc=0 
+runs/seed2/V1_03_difficult V1_03_difficult V1_03_difficult rc=0 
+runs/seed2/V1_03_difficult V1_03_difficult same rc=0 
+runs/seed2/V1_03_difficult V1_03_difficult dec2 rc=0 
+runs/seed2/V1_03_difficult V1_03_difficult dec4 rc=0 
+runs/seed2/V1_03_difficult V1_03_difficult rawbias rc=0 
+runs/seed2/V1_03_difficult V1_03_difficult gtbias rc=0 
+{"n_runs": {"calib": 9, "test": 15}, "test_windows": 15899, "test_pos_rate": 0.024152462419020065, "n_events": {"all": 44, "uncontaminated": 43, "degrading": 11}, "H1": {"auroc": 0.5774495783650232, "ci": [0.45673167768973866, 0.697539818427703], "pass": false}, "H2": {"n_paired": 8, "median_diff_s": 1.7499983310699463, "ci": [0.0, 4.89999532699585], "pass": false}, "H3": {"auroc_diff": 0.002619440863680378, "ci": [-0.15464856122062406, 0.17887071583371703], "pass": false}}
+tilt_riann       AUROC 0.577 [0.457,0.698] shift 0.332 rec 0.380 prec 0.028 fpr_clean 0.322 evdet 0.73 dly_err -0.39999961853027344
+tilt_tg_dcm      AUROC 0.574 [0.469,0.692] shift 0.384 rec 0.370 prec 0.028 fpr_clean 0.317 evdet 0.64 dly_err -0.6999993324279785
+tilt_vqf         AUROC 0.499 [0.378,0.633] shift 0.357 rec 0.273 prec 0.021 fpr_clean 0.311 evdet 0.64 dly_err -0.6999993324279785
+tilt_mahony      AUROC 0.530 [0.385,0.684] shift 0.346 rec 0.297 prec 0.030 fpr_clean 0.241 evdet 0.55 dly_err 0.849999189376831
+tiltx_riann      AUROC 0.564 [0.407,0.714] shift 0.377 rec 0.096 prec 0.027 fpr_clean 0.088 evdet 0.45 dly_err 0.8999991416931152
+tiltx_tg_dcm     AUROC 0.533 [0.365,0.691] shift 0.345 rec 0.096 prec 0.034 fpr_clean 0.065 evdet 0.36 dly_err -0.7999992370605469
+tiltx_vqf        AUROC 0.511 [0.346,0.668] shift 0.381 rec 0.034 prec 0.018 fpr_clean 0.039 evdet 0.36 dly_err -0.09999990463256836
+tiltx_mahony     AUROC 0.505 [0.345,0.686] shift 0.379 rec 0.070 prec 0.053 fpr_clean 0.029 evdet 0.27 dly_err 0.19999980926513672
+tiltn_riann      AUROC 0.577 [0.457,0.697] shift 0.332 rec 0.383 prec 0.028 fpr_clean 0.323 evdet 0.73 dly_err -0.39999961853027344
+tiltn_tg_dcm     AUROC 0.574 [0.469,0.692] shift 0.384 rec 0.370 prec 0.028 fpr_clean 0.318 evdet 0.64 dly_err -0.6999993324279785
+tiltn_vqf        AUROC 0.499 [0.378,0.632] shift 0.357 rec 0.276 prec 0.021 fpr_clean 0.312 evdet 0.64 dly_err -0.6999993324279785
+tiltn_mahony     AUROC 0.530 [0.385,0.684] shift 0.346 rec 0.297 prec 0.030 fpr_clean 0.241 evdet 0.55 dly_err 0.849999189376831
+cov_p            AUROC 0.784 [0.664,0.899] shift 0.515 rec 0.953 prec 0.030 fpr_clean 0.698 evdet 1.00 dly_err -3.399996757507324
+cov_th           AUROC 0.724 [0.648,0.793] shift 0.575 rec 0.000 prec 0.000 fpr_clean 0.018 evdet 0.00 dly_err None
+cov_v            AUROC 0.913 [0.829,0.978] shift 0.440 rec 0.820 prec 0.156 fpr_clean 0.094 evdet 1.00 dly_err -0.6999993324279785
+dcov_p           AUROC 0.678 [0.533,0.823] shift 0.605 rec 0.328 prec 0.141 fpr_clean 0.050 evdet 0.55 dly_err 0.4999995231628418
+neg_nfeat_slam   AUROC 0.840 [0.645,0.962] shift 0.442 rec 0.701 prec 0.200 fpr_clean 0.008 evdet 1.00 dly_err -0.5999994277954102
+neg_nfeat_msckf  AUROC 0.547 [0.424,0.651] shift 0.539 rec 0.000 prec nan fpr_clean 0.000 evdet 0.00 dly_err None
+spec_p10         AUROC 0.575 [0.498,0.650] shift 0.443 rec 0.091 prec 0.074 fpr_clean 0.017 evdet 1.00 dly_err 2.5999975204467773
+spec_p4          AUROC 0.537 [0.470,0.614] shift 0.414 rec 0.000 prec 0.000 fpr_clean 0.002 evdet 0.00 dly_err None
+spec_p25         AUROC 0.557 [0.471,0.623] shift 0.512 rec 0.198 prec 0.049 fpr_clean 0.074 evdet 1.00 dly_err -0.09999990463256836
+tilt_est_gt      AUROC 0.370 [0.234,0.525] shift 0.622 rec 0.000 prec 0.000 fpr_clean 0.003 evdet 0.00 dly_err None
+{
+ "ablation": {
+  "same": {
+   "tilt_riann": 0.5773024011129794,
+   "tilt_tg_dcm": 0.5745428477059813,
+   "tilt_vqf": 0.49729912322844105,
+   "tilt_mahony": 0.5286512130674994,
+   "tiltx_riann": 0.5615922011370006,
+   "tiltn_riann": 0.577165530666987,
+   "n_windows": 21199
+  },
+  "dec2": {
+   "tilt_riann": 0.5913568940667788,
+   "tilt_tg_dcm": 0.5897468522299624,
+   "tilt_vqf": 0.5120175754664105,
+   "tilt_mahony": 0.5379387611097767,
+   "tiltx_riann": 0.5859289925134118,
+   "tiltn_riann": 0.5912665645768276,
+   "n_windows": 21199
+  },
+  "dec4": {
+   "tilt_riann": 0.6107527123869005,
+   "tilt_tg_dcm": 0.5962270548082312,
+   "tilt_vqf": 0.5223835725438386,
+   "tilt_mahony": 0.5444404826247097,
+   "tiltx_riann": 0.6062631365601729,
+   "tiltn_riann": 0.6106376110977662,
+   "n_windows": 21199
+  },
+  "rawbias": {
+   "tilt_riann": 0.41287270297862116,
+   "tilt_tg_dcm": 0.421255705020418,
+   "tilt_vqf": 0.4794816938906238,
+   "tilt_mahony": 0.41787635619345026,
+   "tiltx_riann": 0.430910826527344,
+   "tiltn_riann": 0.4123602520217792,
+   "n_windows": 21199
+  },
+  "gtbias": {
+   "tilt_riann": 0.6680946733125149,
+   "tilt_tg_dcm": 0.62539684922732,
+   "tilt_vqf": 0.5606055829129635,
+   "tilt_mahony": 0.594657173312515,
+   "tiltx_riann": 0.6418824815837938,
+   "tiltn_riann": 0.6679449165265434,
+   "n_windows": 21199
+  }
+ },
+ "physics_median_implied_tilt": 0.17256440541662524,
+ "ref_noise": {
+  "tilt_riann": {
+   "p50": 1.2907421154059053,
+   "p95": 12.295659595940997
+  },
+  "tilt_tg_dcm": {
+   "p50": 1.3089359526717206,
+   "p95": 11.425477017003109
+  },
+  "tilt_vqf": {
+   "p50": 1.2564249706517328,
+   "p95": 9.99153376814423
+  },
+  "tilt_mahony": {
+   "p50": 1.9242307520672808,
+   "p95": 10.854605777404657
+  },
+  "tilt_est_gt": {
+   "p50": 0.2875849874208826,
+   "p95": 0.8338035398504404
+  }
+ }
+}

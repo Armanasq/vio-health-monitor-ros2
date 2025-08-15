@@ -1,0 +1,146 @@
+{
+ "MH_01_easy": {
+  "clean": {
+   "posyaw": 0.098,
+   "evo_se3": 0.098
+  },
+  "clean_rep": {
+   "posyaw": 0.087,
+   "evo_se3": 0.086
+  },
+  "seed1": {
+   "posyaw": 0.252,
+   "evo_se3": 0.242
+  },
+  "seed2": {
+   "posyaw": 1.775,
+   "evo_se3": 1.687
+  }
+ },
+ "MH_02_easy": {
+  "clean": {
+   "posyaw": 0.109,
+   "evo_se3": 0.107
+  },
+  "clean_rep": {
+   "posyaw": 0.114,
+   "evo_se3": 0.113
+  },
+  "seed1": {
+   "posyaw": 0.116,
+   "evo_se3": 0.115
+  },
+  "seed2": {
+   "posyaw": 0.445,
+   "evo_se3": 0.443
+  }
+ },
+ "MH_03_medium": {
+  "clean": {
+   "posyaw": 0.088,
+   "evo_se3": 0.088
+  },
+  "clean_rep": {
+   "posyaw": 0.093,
+   "evo_se3": 0.092
+  },
+  "seed1": {
+   "posyaw": 0.121,
+   "evo_se3": 0.12
+  },
+  "seed2": {
+   "posyaw": 0.429,
+   "evo_se3": 0.428
+  }
+ },
+ "MH_04_difficult": {
+  "clean": {
+   "posyaw": 0.147,
+   "evo_se3": 0.144
+  },
+  "clean_rep": {
+   "posyaw": 0.181,
+   "evo_se3": 0.179
+  },
+  "seed1": {
+   "posyaw": 0.359,
+   "evo_se3": 0.349
+  },
+  "seed2": {
+   "posyaw": 0.621,
+   "evo_se3": 0.618
+  }
+ },
+ "MH_05_difficult": {
+  "clean": {
+   "posyaw": 0.388,
+   "evo_se3": 0.384
+  },
+  "clean_rep": {
+   "posyaw": 0.388,
+   "evo_se3": 0.384
+  },
+  "seed1": {
+   "posyaw": 0.706,
+   "evo_se3": 0.676
+  },
+  "seed2": {
+   "posyaw": 0.372,
+   "evo_se3": 0.371
+  }
+ },
+ "V1_01_easy": {
+  "clean": {
+   "posyaw": 0.056,
+   "evo_se3": 0.056
+  },
+  "clean_rep": {
+   "posyaw": 0.064,
+   "evo_se3": 0.064
+  },
+  "seed1": {
+   "posyaw": 0.52,
+   "evo_se3": 0.519
+  },
+  "seed2": {
+   "posyaw": 0.318,
+   "evo_se3": 0.317
+  }
+ },
+ "V1_02_medium": {
+  "clean": {
+   "posyaw": 0.056,
+   "evo_se3": 0.056
+  },
+  "clean_rep": {
+   "posyaw": 0.049,
+   "evo_se3": 0.049
+  },
+  "seed1": {
+   "posyaw": 0.205,
+   "evo_se3": 0.204
+  },
+  "seed2": {
+   "posyaw": 0.575,
+   "evo_se3": 0.574
+  }
+ },
+ "V1_03_difficult": {
+  "clean": {
+   "posyaw": 0.063,
+   "evo_se3": 0.063
+  },
+  "clean_rep": {
+   "posyaw": 0.055,
+   "evo_se3": 0.055
+  },
+  "seed1": {
+   "posyaw": 0.165,
+   "evo_se3": 0.163
+  },
+  "seed2": {
+   "posyaw": 0.543,
+   "evo_se3": 0.531
+  }
+ }
+}

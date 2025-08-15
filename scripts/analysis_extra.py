@@ -24,8 +24,8 @@ G = 9.81
 def ablation_auc(variant, sigs):
     ys, ss = [], {k: [] for k in sigs}
     for p in sorted(glob.glob(f'{R}/runs/*/*/ablation_{variant}/table.csv')):
-        seq = p.split('/')[-3]
-        if seq not in TEST:
+        seq, kind = p.split('/')[-3], p.split('/')[-4]
+        if seq not in TEST or kind == 'clean_rep':  # same run set as the pre-registered evaluation
             continue
         T = np.genfromtxt(p, delimiter=',', names=True)
         ys.append(T['verr'] > VTH)
@@ -35,6 +35,17 @@ def ablation_auc(variant, sigs):
         return None
     y = np.concatenate(ys)
     return {k: float(roc_auc_score(y, np.concatenate(v))) for k, v in ss.items()} | {'n_windows': int(len(y))}
+
+
+def per_seq_clean_tilt(variant=None):
+    """Median / p95 of tilt_riann on clean runs per sequence (reference + estimator disagreement level)."""
+    out = {}
+    for p in sorted(glob.glob(f'{R}/runs/clean/*/' + (f'ablation_{variant}/' if variant else '') + 'table.csv')):
+        seq = p.split('/')[-3 if variant else -2]
+        T = np.genfromtxt(p, delimiter=',', names=True)
+        x = T['tilt_riann'][np.isfinite(T['tilt_riann'])]
+        out[seq] = {'p50': float(np.median(x)), 'p95': float(np.percentile(x, 95))}
+    return out
 
 
 def equivalence():
@@ -108,7 +119,8 @@ def main():
     runs = load()
     sigs = ['tilt_riann', 'tilt_tg_dcm', 'tilt_vqf', 'tilt_mahony', 'tiltx_riann', 'tiltn_riann']
     res = {'ablation': {v: ablation_auc(v, sigs) for v in ('same', 'dec2', 'dec4', 'rawbias', 'gtbias')},
-           'online_offline_equivalence': equivalence(), 'physics': physics(runs)}
+           'online_offline_equivalence': equivalence(), 'physics': physics(runs),
+           'clean_tilt_riann_by_seq_preflight': per_seq_clean_tilt(), 'clean_tilt_riann_by_seq_gtbias': per_seq_clean_tilt('gtbias')}
     cal_clean = [r for r in runs if r['kind'] == 'clean' and r['seq'] in CALIB]
     allsig = sigs + ['cov_p', 'dcov_p', 'neg_nfeat_slam', 'spec_p10', 'tilt_est_gt']
     thr = {k: conformal_threshold(np.concatenate([col(r['T'], k) for r in cal_clean])) for k in allsig}

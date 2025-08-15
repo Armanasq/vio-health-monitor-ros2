@@ -81,3 +81,20 @@
   Not changed (pre-registered); the pre-registered GT-bias ablation is the check that the tilt result does not hinge on this, and
   VQF (online rest/motion bias estimation) is unaffected by construction. Flagged for REPORT limits.
 - MH batch: clean, seed1, seed2, clean_rep, 4 runs in parallel.
+
+## 18:04 (real clock) — interruption and resume
+- Note on times: section-header times after "17:20" above were my estimates, not clock readings; the real clock at resume is 18:04.
+- The session was terminated by a transient network error (EAI_AGAIN); all background jobs died (V2 download at 4.1/6.0 GB).
+- Validation of the MH runs (all 20 had finished before the interruption): every run has `graph ready` (1.2-2.4 s) and the injector saw
+  exactly (ASL frame pairs - 20 x start offset) frames (e.g. MH_01 2882 = 3682 - 800); all have table.csv. No re-run needed for MH_01-04.
+- **MH_05 baseline broken**: OpenVINS diverged right after initialisation (t_rel 22.8 s, before any injection) in clean, clean_rep and
+  seed1 (ATE ~6400 m); seed2 initialised fine. IMU shows hand-held motion 3-13 s, still 14 s, take-off ~19 s; the run_ros_eth.sh offset
+  (5 s) starts inside the hand-held motion. Fix (baseline repair, decided only from init success, before any test evaluation):
+  MH_05 offset 14 s; MH_05 schedules regenerated (same seeded types/durations, shifted; seed2 lost one event). Old runs moved to
+  runs/_invalid/. Re-running the 4 MH_05 runs.
+- V2 download restarted (resumes per 64 MB chunk; chunks are length-checked, MD5 verified at the end).
+
+## Deviation: V2 test set dropped (user instruction via coordinator)
+- The user stopped all downloading (V2 archive killed at ~4.2/6.0 GB; the resumed download had also failed on chunk 55 at ~30 MB/min).
+  Partial V2 files deleted. **Test set = MH_01-05 only** (pre-registration said MH + V2). Decided before any test-set evaluation
+  (no evaluate.py run on MH yet; only per-run ATE/label tables exist). Calibration set unchanged (V1).

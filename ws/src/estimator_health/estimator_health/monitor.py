@@ -41,7 +41,7 @@ class MonitorCore:
                  spectral_cfg=None, imu_decimate=1, gyro_bias=(0.0, 0.0, 0.0)):
         self.gyro_bias = np.asarray(gyro_bias, float)  # pre-flight static calibration (see PREREGISTRATION.md)
         self.refs = {r: attitude.make_reference(r, imu_dt * imu_decimate) for r in refs}
-        self.imu_dt, self.dec, self.n_imu = imu_dt, imu_decimate, 0
+        self.imu_dt, self.dec, self.n_imu, self.t_last = imu_dt, imu_decimate, 0, None
         self.ref_q = {r: collections.deque(maxlen=400) for r in refs}  # (t, q)
         self.ref_sigma2 = math.radians(ref_sigma_deg) ** 2
         self.spec = spectral.SpectralHealth(**(spectral_cfg or {}))
@@ -52,8 +52,13 @@ class MonitorCore:
         c0 = time.process_time()
         self.n_imu += 1
         if (self.n_imu - 1) % self.dec == 0:  # IMU-rate ablation: references see every dec-th sample
+            # measured dt (fix after the evaluation: a fixed dt mis-integrated the 0.1-0.5 % IMU messages lost online)
+            dt = t - self.t_last if self.t_last is not None else self.imu_dt * self.dec
+            if not 0.0 < dt < 0.1:
+                dt = self.imu_dt * self.dec
+            self.t_last = t
             for r, f in self.refs.items():
-                self.ref_q[r].append((t, f.step(acc, gyr - self.gyro_bias, self.imu_dt * self.dec)))
+                self.ref_q[r].append((t, f.step(acc, gyr - self.gyro_bias, dt)))
         self.cpu_imu.append(time.process_time() - c0)
 
     def on_features(self, n, kind='msckf'):
@@ -158,7 +163,9 @@ def main(args=None):
         da.header.stamp = m.header.stamp
         pub_diag.publish(da)
 
-    node.create_subscription(Imu, p('imu_topic', '/imu0'), on_imu, qos_profile_sensor_data)
+    imu_qos = qos_profile_sensor_data
+    imu_qos.depth = 200  # depth 5 lost 0.1-0.5 % of IMU messages under load in the study (fixed afterwards)
+    node.create_subscription(Imu, p('imu_topic', '/imu0'), on_imu, imu_qos)
     node.create_subscription(Odometry, p('odom_topic', '/ov_msckf/odomimu'), on_odom, 50)
     node.create_subscription(PointCloud2, p('features_topic', '/ov_msckf/points_msckf'), on_pts, 10)
     node.create_subscription(PointCloud2, p('slam_features_topic', '/ov_msckf/points_slam'), on_slam, 10)

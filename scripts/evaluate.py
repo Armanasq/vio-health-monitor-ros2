@@ -12,8 +12,8 @@ from sklearn.metrics import roc_auc_score
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CALIB = ['V1_01_easy', 'V1_02_medium', 'V1_03_difficult']
-TEST = ['MH_01_easy', 'MH_02_easy', 'MH_03_medium', 'MH_04_difficult', 'MH_05_difficult',
-        'V2_01_easy', 'V2_02_medium', 'V2_03_difficult']
+TEST = ['MH_01_easy', 'MH_02_easy', 'MH_03_medium', 'MH_04_difficult', 'MH_05_difficult']
+# deviation from PREREGISTRATION.md: V2_01-03 dropped from the test set (download stopped for bandwidth, before any test evaluation)
 SIGNALS = ['tilt_riann', 'tilt_tg_dcm', 'tilt_vqf', 'tilt_mahony',
            'tiltx_riann', 'tiltx_tg_dcm', 'tiltx_vqf', 'tiltx_mahony',
            'tiltn_riann', 'tiltn_tg_dcm', 'tiltn_vqf', 'tiltn_mahony',

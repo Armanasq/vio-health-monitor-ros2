@@ -48,4 +48,5 @@ or use `scripts/run_one.sh SEQ SCHEDULE OUT DOMAIN_ID` which also records the ou
   estimator's own covariance/feature counts. Use the monitor as a logger/diagnostics bridge and calibrate thresholds on
   healthy data from your own platform.
 - `run_subscribe_msckf` sometimes ignores SIGINT; `run_one.sh` escalates to SIGKILL after 20 s.
-- CPU: ~0.9 ms per IMU message with all four references in Python (≈18 % of one core at 200 Hz); drop references you do not need.
+- CPU: 1.09 ms mean / ~1.97 ms p99 per IMU message with all four references (≈22 % of one core at 200 Hz; results/monitor_runtime.json); drop references you do not need.
+- IMU subscription: best-effort, queue depth 200, measured dt between samples (the evaluated runs used depth 5 + fixed dt and lost 0.08-0.46 % of IMU messages; fixed after the evaluation).

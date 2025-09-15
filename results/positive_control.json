@@ -17,6 +17,28 @@
   "clean/V1_03_difficult"
  ],
  "by_magnitude_deg": {
+  "0.0": {
+   "mahony": {
+    "n": 36,
+    "detection_rate": 0.3888888888888889,
+    "median_delay_s": 0.7249999046325684
+   },
+   "vqf": {
+    "n": 36,
+    "detection_rate": 0.3611111111111111,
+    "median_delay_s": 0.014999628067016602
+   },
+   "riann": {
+    "n": 36,
+    "detection_rate": 0.3333333333333333,
+    "median_delay_s": 0.007499814033508301
+   },
+   "tg_dcm": {
+    "n": 36,
+    "detection_rate": 0.3055555555555556,
+    "median_delay_s": 0.02499985694885254
+   }
+  },
   "0.5": {
    "mahony": {
     "n": 36,

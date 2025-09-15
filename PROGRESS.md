@@ -98,3 +98,15 @@
 - The user stopped all downloading (V2 archive killed at ~4.2/6.0 GB; the resumed download had also failed on chunk 55 at ~30 MB/min).
   Partial V2 files deleted. **Test set = MH_01-05 only** (pre-registration said MH + V2). Decided before any test-set evaluation
   (no evaluate.py run on MH yet; only per-run ATE/label tables exist). Calibration set unchanged (V1).
+
+## 18:10-19:00 (real clock) — test evaluation, report
+- MH_05 re-run with offset 14 s: all 4 runs initialised (clean ATE 0.384 m; clean and clean_rep byte-identical).
+- `scripts/postprocess.py`: ATE + labels + 5 offline ablation variants for 32 runs; `evaluate.py` (pre-registered, test = MH only).
+- **H1 FAIL** (tilt_riann AUROC 0.577 [0.457, 0.698]); **H2 FAIL** (tilt later than cov_p by 1.75 s median, CI [0, 4.9]);
+  **H3 FAIL** (vs spec_p10: +0.003 [-0.155, 0.179]). cov_v 0.913, neg_nfeat_slam 0.840, cov_p 0.784, spec_p10 0.575, oracle 0.370.
+- Bias ablation: GT-bias oracle tilt_riann 0.670 [0.580, 0.749] -> still fails H1. Positive control: 5 deg tilt faults flagged 92 %,
+  0 deg 33 % (thresholds transfer poorly from V1 to MH).
+- Found after evaluation: online monitor lost 0.08-0.46 % IMU msgs (best-effort depth 5) and integrated with a fixed dt.
+  Fixed in code (measured dt, depth 200). Lossless offline replay changes AUROC(tilt_riann) 0.577 -> 0.579. Not re-run.
+- REPORT.md, USAGE.md, reproduce.sh written. reproduce.sh checked piecewise (syntax, data hashes, schedule regeneration
+  identical, module self-tests); a full end-to-end re-run (~25 GB download + ~2 h replays) was NOT executed in this session.

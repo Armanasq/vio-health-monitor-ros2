@@ -1,0 +1,418 @@
+{
+ "NOTE": "POST-HOC / EXPLORATORY follow-up analysis, not part of the pre-registered evaluation",
+ "signals": {
+  "own_att_0.5": {
+   "auroc": 0.4329080056934149,
+   "auroc_ci_1000boot": [
+    0.3621197674078614,
+    0.4978892666150283
+   ],
+   "threshold_V1_clean_1.5pct": 0.08135411179344429,
+   "recall": 0.07291666666666667,
+   "precision": 0.04281345565749235,
+   "fpr_test_clean_runs": 0.02207547169811321,
+   "recall_on_degraded_windows_missed_by_cov_v": 0.043478260869565216,
+   "n_degraded_missed_by_cov_v": 69,
+   "by_type_event_windows": {
+    "blackout": {
+     "n_windows": 570,
+     "n_degraded": 94,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.07563025210084033
+    },
+    "blur": {
+     "n_windows": 790,
+     "n_degraded": 6,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.05102040816326531
+    },
+    "drop": {
+     "n_windows": 870,
+     "n_degraded": 133,
+     "recall_degraded": 0.12030075187969924,
+     "flag_rate_nondegraded": 0.054274084124830396
+    },
+    "freeze": {
+     "n_windows": 770,
+     "n_degraded": 46,
+     "recall_degraded": 0.15217391304347827,
+     "flag_rate_nondegraded": 0.07458563535911603
+    },
+    "lowcontrast": {
+     "n_windows": 990,
+     "n_degraded": 88,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.07317073170731707
+    }
+   }
+  },
+  "own_att_1.0": {
+   "auroc": 0.45272887796755823,
+   "auroc_ci_1000boot": [
+    0.36437167465108095,
+    0.5362082439812977
+   ],
+   "threshold_V1_clean_1.5pct": 0.14179502788521722,
+   "recall": 0.08854166666666667,
+   "precision": 0.04479578392621871,
+   "fpr_test_clean_runs": 0.027547169811320753,
+   "recall_on_degraded_windows_missed_by_cov_v": 0.11594202898550725,
+   "n_degraded_missed_by_cov_v": 69,
+   "by_type_event_windows": {
+    "blackout": {
+     "n_windows": 570,
+     "n_degraded": 94,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.06932773109243698
+    },
+    "blur": {
+     "n_windows": 790,
+     "n_degraded": 6,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.03826530612244898
+    },
+    "drop": {
+     "n_windows": 870,
+     "n_degraded": 133,
+     "recall_degraded": 0.21052631578947367,
+     "flag_rate_nondegraded": 0.06377204884667571
+    },
+    "freeze": {
+     "n_windows": 770,
+     "n_degraded": 46,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.08287292817679558
+    },
+    "lowcontrast": {
+     "n_windows": 990,
+     "n_degraded": 88,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.11197339246119734
+    }
+   }
+  },
+  "own_att_2.0": {
+   "auroc": 0.4919041720378129,
+   "auroc_ci_1000boot": [
+    0.36808403308356996,
+    0.59218445117921
+   ],
+   "threshold_V1_clean_1.5pct": 0.24487397190605228,
+   "recall": 0.11458333333333333,
+   "precision": 0.05200945626477541,
+   "fpr_test_clean_runs": 0.023962264150943397,
+   "recall_on_degraded_windows_missed_by_cov_v": 0.21739130434782608,
+   "n_degraded_missed_by_cov_v": 69,
+   "by_type_event_windows": {
+    "blackout": {
+     "n_windows": 570,
+     "n_degraded": 94,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.07773109243697479
+    },
+    "blur": {
+     "n_windows": 790,
+     "n_degraded": 6,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.03826530612244898
+    },
+    "drop": {
+     "n_windows": 870,
+     "n_degraded": 133,
+     "recall_degraded": 0.2932330827067669,
+     "flag_rate_nondegraded": 0.051560379918588875
+    },
+    "freeze": {
+     "n_windows": 770,
+     "n_degraded": 46,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.1298342541436464
+    },
+    "lowcontrast": {
+     "n_windows": 990,
+     "n_degraded": 88,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.14079822616407983
+    }
+   }
+  },
+  "gyro_att_0.5": {
+   "auroc": 0.43000574041250406,
+   "auroc_ci_1000boot": [
+    0.36002630362682464,
+    0.4953221373549816
+   ],
+   "threshold_V1_clean_1.5pct": 0.0855409300744457,
+   "recall": 0.0703125,
+   "precision": 0.0453781512605042,
+   "fpr_test_clean_runs": 0.019433962264150943,
+   "recall_on_degraded_windows_missed_by_cov_v": 0.043478260869565216,
+   "n_degraded_missed_by_cov_v": 69,
+   "by_type_event_windows": {
+    "blackout": {
+     "n_windows": 570,
+     "n_degraded": 94,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.06722689075630252
+    },
+    "blur": {
+     "n_windows": 790,
+     "n_degraded": 6,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.047193877551020405
+    },
+    "drop": {
+     "n_windows": 870,
+     "n_degraded": 133,
+     "recall_degraded": 0.10526315789473684,
+     "flag_rate_nondegraded": 0.050203527815468114
+    },
+    "freeze": {
+     "n_windows": 770,
+     "n_degraded": 46,
+     "recall_degraded": 0.17391304347826086,
+     "flag_rate_nondegraded": 0.07044198895027624
+    },
+    "lowcontrast": {
+     "n_windows": 990,
+     "n_degraded": 88,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.06873614190687362
+    }
+   }
+  },
+  "gyro_att_1.0": {
+   "auroc": 0.4487173031474916,
+   "auroc_ci_1000boot": [
+    0.36090982139331823,
+    0.5282272341322388
+   ],
+   "threshold_V1_clean_1.5pct": 0.15613797485991637,
+   "recall": 0.078125,
+   "precision": 0.04769475357710652,
+   "fpr_test_clean_runs": 0.020566037735849058,
+   "recall_on_degraded_windows_missed_by_cov_v": 0.11594202898550725,
+   "n_degraded_missed_by_cov_v": 69,
+   "by_type_event_windows": {
+    "blackout": {
+     "n_windows": 570,
+     "n_degraded": 94,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.06722689075630252
+    },
+    "blur": {
+     "n_windows": 790,
+     "n_degraded": 6,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.030612244897959183
+    },
+    "drop": {
+     "n_windows": 870,
+     "n_degraded": 133,
+     "recall_degraded": 0.18796992481203006,
+     "flag_rate_nondegraded": 0.04748982360922659
+    },
+    "freeze": {
+     "n_windows": 770,
+     "n_degraded": 46,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.07458563535911603
+    },
+    "lowcontrast": {
+     "n_windows": 990,
+     "n_degraded": 88,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.0942350332594235
+    }
+   }
+  },
+  "gyro_att_2.0": {
+   "auroc": 0.4873754565474272,
+   "auroc_ci_1000boot": [
+    0.3661923993332926,
+    0.5852788206852354
+   ],
+   "threshold_V1_clean_1.5pct": 0.28239679803840956,
+   "recall": 0.109375,
+   "precision": 0.0639269406392694,
+   "fpr_test_clean_runs": 0.017924528301886792,
+   "recall_on_degraded_windows_missed_by_cov_v": 0.2028985507246377,
+   "n_degraded_missed_by_cov_v": 69,
+   "by_type_event_windows": {
+    "blackout": {
+     "n_windows": 570,
+     "n_degraded": 94,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.06722689075630252
+    },
+    "blur": {
+     "n_windows": 790,
+     "n_degraded": 6,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.029336734693877552
+    },
+    "drop": {
+     "n_windows": 870,
+     "n_degraded": 133,
+     "recall_degraded": 0.2932330827067669,
+     "flag_rate_nondegraded": 0.024423337856173677
+    },
+    "freeze": {
+     "n_windows": 770,
+     "n_degraded": 46,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.09944751381215469
+    },
+    "lowcontrast": {
+     "n_windows": 990,
+     "n_degraded": 88,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.09866962305986696
+    }
+   }
+  },
+  "cov_v": {
+   "auroc": 0.9127796352991727,
+   "auroc_ci_1000boot": [
+    0.8278869829421848,
+    0.977061014999375
+   ],
+   "threshold_V1_clean_1.5pct": 0.0011267349209227997,
+   "recall": 0.8203125,
+   "precision": 0.15625,
+   "fpr_test_clean_runs": 0.0939622641509434,
+   "recall_on_degraded_windows_missed_by_cov_v": 0.0,
+   "n_degraded_missed_by_cov_v": 69,
+   "by_type_event_windows": {
+    "blackout": {
+     "n_windows": 570,
+     "n_degraded": 94,
+     "recall_degraded": 0.925531914893617,
+     "flag_rate_nondegraded": 0.32142857142857145
+    },
+    "blur": {
+     "n_windows": 790,
+     "n_degraded": 6,
+     "recall_degraded": 1.0,
+     "flag_rate_nondegraded": 0.10076530612244898
+    },
+    "drop": {
+     "n_windows": 870,
+     "n_degraded": 133,
+     "recall_degraded": 0.7142857142857143,
+     "flag_rate_nondegraded": 0.26322930800542743
+    },
+    "freeze": {
+     "n_windows": 770,
+     "n_degraded": 46,
+     "recall_degraded": 1.0,
+     "flag_rate_nondegraded": 0.26243093922651933
+    },
+    "lowcontrast": {
+     "n_windows": 990,
+     "n_degraded": 88,
+     "recall_degraded": 0.8295454545454546,
+     "flag_rate_nondegraded": 0.16186252771618626
+    }
+   }
+  },
+  "neg_nfeat_slam": {
+   "auroc": 0.8404340725373294,
+   "auroc_ci_1000boot": [
+    0.6404404583974752,
+    0.9606844338477897
+   ],
+   "threshold_V1_clean_1.5pct": -7.0,
+   "recall": 0.7005208333333334,
+   "precision": 0.2,
+   "fpr_test_clean_runs": 0.00830188679245283,
+   "recall_on_degraded_windows_missed_by_cov_v": 0.9565217391304348,
+   "n_degraded_missed_by_cov_v": 69,
+   "by_type_event_windows": {
+    "blackout": {
+     "n_windows": 570,
+     "n_degraded": 94,
+     "recall_degraded": 1.0,
+     "flag_rate_nondegraded": 0.3550420168067227
+    },
+    "blur": {
+     "n_windows": 790,
+     "n_degraded": 6,
+     "recall_degraded": 1.0,
+     "flag_rate_nondegraded": 0.13010204081632654
+    },
+    "drop": {
+     "n_windows": 870,
+     "n_degraded": 133,
+     "recall_degraded": 0.44360902255639095,
+     "flag_rate_nondegraded": 0.052917232021709636
+    },
+    "freeze": {
+     "n_windows": 770,
+     "n_degraded": 46,
+     "recall_degraded": 0.1956521739130435,
+     "flag_rate_nondegraded": 0.2803867403314917
+    },
+    "lowcontrast": {
+     "n_windows": 990,
+     "n_degraded": 88,
+     "recall_degraded": 1.0,
+     "flag_rate_nondegraded": 0.4778270509977827
+    }
+   }
+  },
+  "spec_p10": {
+   "auroc": 0.5748301375013428,
+   "auroc_ci_1000boot": [
+    0.4973110854849336,
+    0.6473188903809985
+   ],
+   "threshold_V1_clean_1.5pct": 7.01825640409142e-05,
+   "recall": 0.09114583333333333,
+   "precision": 0.07383966244725738,
+   "fpr_test_clean_runs": 0.016792452830188678,
+   "recall_on_degraded_windows_missed_by_cov_v": 0.10144927536231885,
+   "n_degraded_missed_by_cov_v": 69,
+   "by_type_event_windows": {
+    "blackout": {
+     "n_windows": 570,
+     "n_degraded": 94,
+     "recall_degraded": 0.05319148936170213,
+     "flag_rate_nondegraded": 0.09663865546218488
+    },
+    "blur": {
+     "n_windows": 790,
+     "n_degraded": 6,
+     "recall_degraded": 0.0,
+     "flag_rate_nondegraded": 0.02295918367346939
+    },
+    "drop": {
+     "n_windows": 870,
+     "n_degraded": 133,
+     "recall_degraded": 0.16541353383458646,
+     "flag_rate_nondegraded": 0.054274084124830396
+    },
+    "freeze": {
+     "n_windows": 770,
+     "n_degraded": 46,
+     "recall_degraded": 0.043478260869565216,
+     "flag_rate_nondegraded": 0.0856353591160221
+    },
+    "lowcontrast": {
+     "n_windows": 990,
+     "n_degraded": 88,
+     "recall_degraded": 0.022727272727272728,
+     "flag_rate_nondegraded": 0.04212860310421286
+    }
+   }
+  }
+ },
+ "test_windows": 15899,
+ "test_degraded": 384,
+ "sanity_cov_v_auroc_matches_preregistered_0.913": 0.9127796352991727,
+ "fused_max_cov_v_gyro_att_1.0": {
+  "auroc": 0.8959874180900204,
+  "recall_at_1": 0.8411458333333334,
+  "fpr_test_clean_at_1": 0.11320754716981132
+ }
+}

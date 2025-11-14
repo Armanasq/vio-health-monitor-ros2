@@ -1,12 +1,26 @@
+# datasets, bags, recordings (EuRoC is downloaded by scripts/download_euroc.sh)
 data/
+runs/
+*.bag
+*.db3
+*.mcap
+*.zip
+*.h5
+*.hdf5
+*.onnx
+followup/cache/
+# colcon / OpenVINS (cloned at a pinned commit by scripts/build.sh)
 build/
 install/
 log/
-__pycache__/
-*.pyc
-runs/
-.venv/
+ws/build/
+ws/install/
+ws/log/
 ws/src/open_vins/
 ws/compat_include/
-runs/
-followup/cache/
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/

@@ -3,7 +3,7 @@
 ## 2026-11-27 16:00 Stage 0: setup
 - Read the prior KITTI pre-registered check (`~/project/slam_paper/portfolio/03_imu_tilt_check/REPORT.md`): NEGATIVE because
   the complementary filter's pitch is corrupted by car acceleration (pitch RMSE up to 4.6 deg); the GT-tilt oracle reached AUROC up to 0.99.
-  Consequence for this study: the reference must stay accurate under acceleration, so a learned reference (RIANN, the applicant's TG-DCM)
+  Consequence for this study: the reference must stay accurate under acceleration, so a learned reference (RIANN, the author's TG-DCM)
   is the main candidate, and we report the reference's own tilt accuracy against GT before using it.
 - Created `~/project/estimator_health_ros2` (git, local only).
 - EuRoC download: the old robotics.ethz.ch links are gone; the dataset is on the ETH Research Collection
@@ -24,7 +24,7 @@
   symlink to /usr/include/ceres passed with -I (ahead of /usr/local/include).
 - Lanegger et al. full text: WebFetch blocked; PDF fetched with curl, read with pdftotext. Exact method in `docs/READING.md`.
 - Reference models checked BEFORE building anything on them (`scripts/check_reference_models.py` -> `results/reference_models_check.json`):
-  RIANN and the applicant's TG-DCM run causally sample-by-sample with carried GRU state (ONNX, 1 thread) and reproduce the
+  RIANN and the author's TG-DCM run causally sample-by-sample with carried GRU state (ONNX, 1 thread) and reproduce the
   published EuRoC tilt RMSE of `riann_dev/TG-DCM/results/full_evaluation/tables/per_sequence.csv` to <= 0.003 deg
   (e.g. V1_02 RIANN 1.119 vs 1.119, TG-DCM 1.154 vs 1.154). 50-270 us/sample -> fine at 200 Hz. TG-DCM's training set is
   Myon + TUM-VI rooms 1-3 (riann_dev/TG-DCM/src/tg_dcm/data.py), so EuRoC is held out. NOTE: on EuRoC TG-DCM is NOT better than
@@ -94,8 +94,8 @@
   runs/_invalid/. Re-running the 4 MH_05 runs.
 - V2 download restarted (resumes per 64 MB chunk; chunks are length-checked, MD5 verified at the end).
 
-## Deviation: V2 test set dropped (user instruction via coordinator)
-- The user stopped all downloading (V2 archive killed at ~4.2/6.0 GB; the resumed download had also failed on chunk 55 at ~30 MB/min).
+## Deviation: V2 test set dropped (bandwidth limit)
+- Downloading was stopped (V2 archive killed at ~4.2/6.0 GB; the resumed download had also failed on chunk 55 at ~30 MB/min).
   Partial V2 files deleted. **Test set = MH_01-05 only** (pre-registration said MH + V2). Decided before any test-set evaluation
   (no evaluate.py run on MH yet; only per-run ATE/label tables exist). Calibration set unchanged (V1).
 

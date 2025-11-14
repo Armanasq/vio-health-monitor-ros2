@@ -3,7 +3,7 @@
 GRU state) and reproduce their published EuRoC tilt RMSE?  Uses the IMU+GT HDF5 copies
 (no images) in ~/project/TG-DCM-PINN/data/EuRoC-MAV. Writes results/reference_models_check.json.
 
-References: RIANN (pip riann 0.1.3 ONNX), TG-DCM (applicant's model, riann_dev/tg_dcm.onnx),
+References: RIANN (pip riann 0.1.3 ONNX), TG-DCM (author's model, riann_dev/tg_dcm.onnx),
 VQF 6D (pip vqf), Mahony complementary filter (own, eh_monitor/attitude.py)."""
 import glob, json, os, sys, time
 import h5py, numpy as np

@@ -3,8 +3,8 @@
   <name>estimator_health</name>
   <version>0.1.0</version>
   <description>Online VIO health monitor (IMU-only tilt references, covariance, spectral baseline) and a seeded camera fault injector.</description>
-  <maintainer email="noreply@example.com">estimator_health</maintainer>
-  <license>Apache-2.0</license>
+  <maintainer email="noreply@example.com">Arman Asgharpoor</maintainer>
+  <license>MIT</license>
   <exec_depend>rclpy</exec_depend>
   <exec_depend>sensor_msgs</exec_depend>
   <exec_depend>nav_msgs</exec_depend>

@@ -10,7 +10,7 @@ evaluation run. Stage log: `PROGRESS.md`. Every number below comes from a file i
 ## 1. Question
 Can an independent inertial attitude reference flag degradation of a visual-inertial estimator earlier or more reliably
 than the estimator's own signals (covariance, feature count)? The reference is roll/pitch from the IMU alone: Mahony
-complementary filter, VQF, RIANN, and the applicant's TG-DCM. The second part of the question is how it compares with a
+complementary filter, VQF, RIANN, and the author's TG-DCM. The second part of the question is how it compares with a
 re-implementation of the spectral-health baseline of Lanegger et al. (2026).
 
 ## 2. Prior art (what was verified, and how)
@@ -31,7 +31,7 @@ re-implementation of the spectral-health baseline of Lanegger et al. (2026).
   registration, i.e. self-assessment from the estimator's own constraints.
 - **"Uncertainty-aware VI-SLAM"**: I did not identify and verify a specific paper in this session, so none is cited.
   NEES/NIS consistency checks are textbook material (Bar-Shalom et al., 2001); that reference is from memory.
-- **The applicant's pre-registered KITTI check** (`~/project/slam_paper/portfolio/03_imu_tilt_check/REPORT.md`) was also
+- **The author's pre-registered KITTI check** (`~/project/slam_paper/portfolio/03_imu_tilt_check/REPORT.md`) was also
   NEGATIVE. There, car acceleration corrupted a complementary filter, and the GT-tilt oracle was informative for some
   estimators.
 
@@ -79,8 +79,8 @@ ros2 bag play (EuRoC -> rosbag2, scripts/asl_to_rosbag2.py)
 - **What the evaluation uses.** The pre-registered evaluation uses clean, seed1 and seed2 (24 runs). The clean_rep runs
   are used only for run-to-run spread and for the positive control.
 - **Deviations from the pre-registration** (all decided before any test-set evaluation):
-  1. **V2_01–03 were dropped from the test set.** The download was stopped on the user's instruction because of
-     bandwidth, and the partial files were deleted.
+  1. **V2_01–03 were dropped from the test set.** The download was stopped because of a
+     bandwidth limit, and the partial files were deleted.
   2. **MH_05 start offset changed from 5 s to 14 s.**
      - OpenVINS diverged at initialisation, before any injection, in 3 of 4 runs.
      - Cause: at the 5-s offset the platform is being moved by hand.
@@ -230,7 +230,7 @@ Sources: `results/analysis_extra.json`, `results/ablation_bias_ci.json`. AUROC o
 ## 7. Pre-registered outcome
 **H1 FAIL, H2 FAIL, H3 FAIL.**
 - On EuRoC MH, an IMU-only tilt reference did not flag OpenVINS degradation earlier or more reliably than the estimator's
-  own signals. This holds for both learned and classical references, including the applicant's TG-DCM.
+  own signals. This holds for both learned and classical references, including the author's TG-DCM.
 - It was also no better than the spectral baseline.
 - The informative signals were the velocity covariance (AUROC 0.91) and the SLAM feature count (0.84).
 - The spectral baseline was weak (0.58). It tended to fire when vision came back (median +2.6 s after error onset), not

@@ -20,7 +20,9 @@ class SpectralHealth:
     def __init__(self, window_s=1.0, f_co=(4.0, 10.0, 25.0), every_s=0.05):
         self.window_s, self.f_co, self.every_s = window_s, tuple(f_co), every_s
         self.buf = collections.deque()
-        self.last_t, self.last = -1e9, self._nan()
+        self.last_t, self.last = -np.inf, self._nan()
+        if not np.isfinite(window_s) or window_s <= 0 or not np.isfinite(every_s) or every_s <= 0:
+            raise ValueError('window_s and every_s must be finite and positive')
 
     def _nan(self):
         d = {f'spec_p{int(f)}': float('nan') for f in self.f_co}
@@ -28,7 +30,19 @@ class SpectralHealth:
         return d
 
     def update(self, t, v_body):
-        self.buf.append((t, v_body))
+        v_body = np.asarray(v_body, dtype=float)
+        if v_body.shape != (3,):
+            raise ValueError('v_body must have shape (3,)')
+        if not np.isfinite(t) or not np.isfinite(v_body).all():
+            self.buf.clear()
+            self.last_t, self.last = -np.inf, self._nan()
+            return self.last
+        if self.buf and t < self.buf[-1][0]:
+            self.buf.clear()
+            self.last_t, self.last = -np.inf, self._nan()
+        elif self.buf and t == self.buf[-1][0]:
+            return self.last
+        self.buf.append((t, v_body.copy()))
         while self.buf and self.buf[0][0] < t - self.window_s:
             self.buf.popleft()
         if t - self.last_t < self.every_s - 1e-6:
@@ -39,13 +53,22 @@ class SpectralHealth:
 
 
 def band_powers(ts, v, f_co):
+    ts = np.asarray(ts, dtype=float)
+    v = np.asarray(v, dtype=float)
+    if ts.ndim != 1 or v.shape != (len(ts), 3):
+        raise ValueError('expected timestamps (N,) and velocities (N, 3)')
     n = len(ts)
     out = {}
-    if n < 16:
+    if n < 16 or not np.isfinite(ts).all() or not np.isfinite(v).all() or np.any(np.diff(ts) <= 0):
         out = {f'spec_p{int(f)}': float('nan') for f in f_co}
         out['spec_ptot'] = float('nan')
         return out
-    fs = 1.0 / float(np.median(np.diff(ts)))
+    dt = float(np.median(np.diff(ts)))
+    if not np.isfinite(dt) or dt <= 0:
+        out = {f'spec_p{int(f)}': float('nan') for f in f_co}
+        out['spec_ptot'] = float('nan')
+        return out
+    fs = 1.0 / dt
     L = max(8, n // 2)
     f, S = welch(v, fs=fs, window='hann', nperseg=L, noverlap=L // 2, detrend='constant', axis=0)
     S = S.sum(1)  # sum of per-axis PSDs

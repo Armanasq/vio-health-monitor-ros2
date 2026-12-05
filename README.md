@@ -209,16 +209,26 @@ Not included: EuRoC data, rosbags, run recordings, build artefacts and the OpenV
 - D. Laidig, T. Seel. *VQF: Highly Accurate IMU Orientation Estimation with Bias Estimation and Magnetic Disturbance
   Rejection.* Information Fusion, 2023.
 
-## How to cite
-
-```bibtex
-@misc{asgharpoor2026viohealth,
-  author       = {Asgharpoor, Arman},
-  title        = {Can an IMU-only tilt reference flag VIO degradation? A pre-registered ROS 2 study on EuRoC with OpenVINS},
-  year         = {2026},
-  howpublished = {\url{https://github.com/Armanasq/vio-health-monitor-ros2}}
-}
-```
 
 Licence: MIT for the code in this repository (see [`LICENSE`](LICENSE)). OpenVINS (GPL-3.0), EuRoC, RIANN and VQF are
 third-party, and their own licences apply.
+
+## Author and maintainer
+
+**Arman Asgharpoor Golroudbari**
+
+[ORCID](https://orcid.org/0000-0001-6271-4533) · [Google Scholar](https://scholar.google.com/citations?user=IlAgF9UAAAAJ) · [Academic website](https://armanasq.github.io/) · [GitHub](https://github.com/Armanasq) · [Academic email](mailto:A.Asgharpoor@ut.ac.ir)
+
+## Citation
+
+Cite this independent study and its experimental harness at the revision used. Cite OpenVINS, EuRoC and the original diagnostic methods separately where relevant. Machine-readable citation metadata: [CITATION.cff](CITATION.cff).
+
+```bibtex
+@misc{asgharpoor2026viohealth,
+  author = {Asgharpoor Golroudbari, Arman},
+  title = {{Can an IMU-only tilt reference flag VIO degradation? A pre-registered ROS 2 study on EuRoC with OpenVINS}},
+  year = {2026},
+  url = {https://github.com/Armanasq/vio-health-monitor-ros2},
+  note = {Research repository; specify the revision used}
+}
+```

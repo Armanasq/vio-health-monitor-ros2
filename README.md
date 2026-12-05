@@ -54,6 +54,12 @@ flowchart LR
   - Online and offline outputs agree to ≤ 0.004° (`results/analysis_extra.json`).
   - Outputs: `/diagnostics`, a Bool flag, and a labelled `Float64MultiArray` of signals.
 
+## Offline spectral-signal checks
+
+The Welch baseline requires finite three-axis body-frame velocity and monotonically increasing timestamps. Windows with insufficient or invalid samples report NaN, not zero power. A backward timestamp starts a new window; duplicate timestamps do not add another observation. The method still approximates sampling frequency by the median interval and is not a nonuniform spectral estimator.
+
+With NumPy and SciPy installed, run `python -m unittest discover -s tests -p test_spectral.py -v` from the repository root. These tests are ROS-independent numerical checks; they do not reproduce the EuRoC study.
+
 ## Build and run
 
 Requirements: Ubuntu 22.04 with ROS 2 Humble at `/opt/ros/humble`. You also need the system Eigen, Ceres 2.0, Boost and

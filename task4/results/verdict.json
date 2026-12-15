@@ -1,0 +1,150 @@
+{
+ "H1": {
+  "auroc": 0.8935433293767697,
+  "ci": [
+   0.7994205431552409,
+   0.9496390177588192
+  ],
+  "pass": true
+ },
+ "H1b": {
+  "types_with_>=5_degrading": [
+   "blackout",
+   "blur",
+   "time_offset",
+   "extrinsic",
+   "imu_bias"
+  ],
+  "n_pass": 3,
+  "of": 5,
+  "per_type": {
+   "blackout": {
+    "auroc": 0.9585006970198368,
+    "ci": [
+     0.9126974892132389,
+     0.9855053518499564
+    ],
+    "n_degrading": 28
+   },
+   "blur": {
+    "auroc": 0.9626983205806987,
+    "ci": [
+     0.9096296272891978,
+     0.998699294999264
+    ],
+    "n_degrading": 13
+   },
+   "time_offset": {
+    "auroc": 0.8807009228788095,
+    "ci": [
+     0.6056215656574999,
+     0.9808711556652725
+    ],
+    "n_degrading": 7
+   },
+   "extrinsic": {
+    "auroc": 0.7246975146318504,
+    "ci": [
+     0.5751711750043038,
+     0.8277888564654642
+    ],
+    "n_degrading": 18
+   },
+   "imu_bias": {
+    "auroc": 0.8912842230311095,
+    "ci": [
+     0.7295741800287104,
+     0.9819730060234116
+    ],
+    "n_degrading": 10
+   }
+  }
+ },
+ "H2a": {
+  "median_rho_p": 3.2857363025881816,
+  "ci": [
+   2.6282827101744792,
+   4.919806046478805
+  ],
+  "pass": true
+ },
+ "H2b": {
+  "median_rho_v_2cms": 3.084335397667335,
+  "ci": [
+   2.7938683513935176,
+   3.372340831918196
+  ],
+  "pass": true
+ },
+ "H2c": {
+  "median_ratio_p": 2.507542459812761,
+  "ci": [
+   1.8394388198377967,
+   3.5861871992858556
+  ],
+  "pass": true
+ },
+ "H2c_v": {
+  "median_ratio_v_2cms": 3.161528976307762,
+  "ci": [
+   2.589792143543301,
+   3.9689141004390636
+  ],
+  "pass": true
+ },
+ "H3": {
+  "diff": 0.37412637869114507,
+  "ci": [
+   0.2068295453992887,
+   0.5317894525127582
+  ],
+  "pass": true
+ },
+ "H4": {
+  "per_type": {
+   "extrinsic": {
+    "auroc": 0.45224632157328204,
+    "ci": [
+     0.3013719535550597,
+     0.5813873026523682
+    ]
+   },
+   "imu_bias": {
+    "auroc": 0.7788747479052015,
+    "ci": [
+     0.5812053301659876,
+     0.9317540099931408
+    ]
+   }
+  },
+  "pass": false
+ },
+ "verdict": "CONFIRMED",
+ "type_specific": {
+  "blackout": {
+   "auroc_cov_v_lower<=0.5": false,
+   "rho_p_median": 3.2857363025881816,
+   "rho_p_lower<=1": false
+  },
+  "blur": {
+   "auroc_cov_v_lower<=0.5": false,
+   "rho_p_median": 4.368735381425301,
+   "rho_p_lower<=1": false
+  },
+  "time_offset": {
+   "auroc_cov_v_lower<=0.5": false,
+   "rho_p_median": 3.627724845377624,
+   "rho_p_lower<=1": true
+  },
+  "extrinsic": {
+   "auroc_cov_v_lower<=0.5": false,
+   "rho_p_median": 2.8309884490904804,
+   "rho_p_lower<=1": false
+  },
+  "imu_bias": {
+   "auroc_cov_v_lower<=0.5": false,
+   "rho_p_median": 11.997459813970115,
+   "rho_p_lower<=1": false
+  }
+ }
+}

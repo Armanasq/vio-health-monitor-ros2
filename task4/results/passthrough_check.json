@@ -1,0 +1,112 @@
+{
+ "new_run": "runs/clean/a (final harness, rate 0.33)",
+ "rows": [
+  {
+   "seq": "MH_01_easy",
+   "ate_new": 0.09671736812197343,
+   "ate_old": 0.09806881474424727,
+   "ate_old_rep": 0.0872506164556666,
+   "pos_diff_new_old": 0.00552248193277022,
+   "pos_diff_old_old_rep": 0.04737855154938973,
+   "cov_v_ratio": 0.9914893823957719,
+   "ok_ate": true,
+   "ok_pos": true,
+   "ok_cov": true,
+   "ok_all": true
+  },
+  {
+   "seq": "MH_02_easy",
+   "ate_new": 0.1082487878860701,
+   "ate_old": 0.109392611649422,
+   "ate_old_rep": 0.11440568910326195,
+   "pos_diff_new_old": 0.004868199045957104,
+   "pos_diff_old_old_rep": 0.0273817547280883,
+   "cov_v_ratio": 0.9892738985098622,
+   "ok_ate": true,
+   "ok_pos": true,
+   "ok_cov": true,
+   "ok_all": true
+  },
+  {
+   "seq": "MH_03_medium",
+   "ate_new": 0.08932009718170432,
+   "ate_old": 0.0879385741720101,
+   "ate_old_rep": 0.09272670599141263,
+   "pos_diff_new_old": 0.0059613406590696295,
+   "pos_diff_old_old_rep": 0.02835997219205601,
+   "cov_v_ratio": 0.9978711316105945,
+   "ok_ate": true,
+   "ok_pos": true,
+   "ok_cov": true,
+   "ok_all": true
+  },
+  {
+   "seq": "MH_04_difficult",
+   "ate_new": 0.23033315362113285,
+   "ate_old": 0.1469777960415929,
+   "ate_old_rep": 0.18059316934703998,
+   "pos_diff_new_old": 0.12408278191474788,
+   "pos_diff_old_old_rep": 0.07296339382194035,
+   "cov_v_ratio": 0.9993206569962334,
+   "ok_ate": true,
+   "ok_pos": true,
+   "ok_cov": true,
+   "ok_all": true
+  },
+  {
+   "seq": "MH_05_difficult",
+   "ate_new": 0.38773700097681285,
+   "ate_old": 0.38773700097681285,
+   "ate_old_rep": 0.38773700097681285,
+   "pos_diff_new_old": 0.0018475445269794358,
+   "pos_diff_old_old_rep": 7.989902763345489e-05,
+   "cov_v_ratio": 0.9956088964650202,
+   "ok_ate": true,
+   "ok_pos": true,
+   "ok_cov": true,
+   "ok_all": true
+  },
+  {
+   "seq": "V1_01_easy",
+   "ate_new": 0.05878873693762134,
+   "ate_old": 0.05616794473974686,
+   "ate_old_rep": 0.06436314378765962,
+   "pos_diff_new_old": 0.0033899819884719157,
+   "pos_diff_old_old_rep": 0.01802731369119589,
+   "cov_v_ratio": 0.9961552371685891,
+   "ok_ate": true,
+   "ok_pos": true,
+   "ok_cov": true,
+   "ok_all": true
+  },
+  {
+   "seq": "V1_02_medium",
+   "ate_new": 0.056391110703228824,
+   "ate_old": 0.056391110703228824,
+   "ate_old_rep": 0.048805306685702536,
+   "pos_diff_new_old": 0.0010041027092585215,
+   "pos_diff_old_old_rep": 0.019942969188785395,
+   "cov_v_ratio": 0.998230740218292,
+   "ok_ate": true,
+   "ok_pos": true,
+   "ok_cov": true,
+   "ok_all": true
+  },
+  {
+   "seq": "V1_03_difficult",
+   "ate_new": 0.06446214750635906,
+   "ate_old": 0.06317438644898835,
+   "ate_old_rep": 0.055080194239171876,
+   "pos_diff_new_old": 0.0053640085091037374,
+   "pos_diff_old_old_rep": 0.02822933689697648,
+   "cov_v_ratio": 0.9875689669506543,
+   "ok_ate": true,
+   "ok_pos": true,
+   "ok_cov": true,
+   "ok_all": true
+  }
+ ],
+ "n_ok": 8,
+ "n": 8,
+ "passes": true
+}

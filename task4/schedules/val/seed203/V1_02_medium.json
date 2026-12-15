@@ -1,0 +1,26 @@
+{
+ "sequence": "V1_02_medium",
+ "t0_ns": 1403715523912143104,
+ "seed": 203,
+ "bag_start_offset_s": 0,
+ "sequence_duration_s": 85.449999872,
+ "params": "test",
+ "events": [
+  {
+   "id": 0,
+   "t_start": 27.92,
+   "duration": 4.0,
+   "type": "blur",
+   "band": "B",
+   "length_px": 101,
+   "angle_deg": 143.5
+  },
+  {
+   "id": 1,
+   "t_start": 47.879,
+   "duration": 4.0,
+   "type": "time_offset",
+   "dt_ms": -50
+  }
+ ]
+}

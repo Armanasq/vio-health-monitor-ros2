@@ -1,0 +1,55 @@
+{
+ "sequence": "V1_03_difficult",
+ "t0_ns": 1403715886584058112,
+ "seed": 102,
+ "bag_start_offset_s": 0,
+ "sequence_duration_s": 107.4,
+ "params": "dev_v1",
+ "events": [
+  {
+   "id": 0,
+   "t_start": 27.028,
+   "duration": 4.0,
+   "type": "blur",
+   "band": "A",
+   "length_px": 38,
+   "angle_deg": 90.5
+  },
+  {
+   "id": 1,
+   "t_start": 45.086,
+   "duration": 8.0,
+   "type": "extrinsic",
+   "angle_deg": 2,
+   "axis_imu": [
+    0.60904,
+    -0.48283,
+    -0.62924
+   ],
+   "ramp_s": 1.5
+  },
+  {
+   "id": 2,
+   "t_start": 69.055,
+   "duration": 8.0,
+   "type": "blackout"
+  },
+  {
+   "id": 3,
+   "t_start": 89.26,
+   "duration": 4.0,
+   "type": "imu_bias",
+   "mode": "both",
+   "gyro_step": [
+    -0.01725,
+    0.00248,
+    0.00905
+   ],
+   "accel_step": [
+    -0.30673,
+    -0.30296,
+    -0.10129
+   ]
+  }
+ ]
+}

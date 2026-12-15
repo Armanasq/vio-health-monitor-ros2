@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can an IMU-only tilt reference flag VIO degradation?</title>
+<meta name="description" content="A pre-registered ROS 2 study on EuRoC with OpenVINS: an IMU-only tilt check does not flag visual-inertial odometry failures; the velocity covariance ranks them but understates their size.">
+<style>
+:root{--bg:#fbfbfa;--fg:#1f2328;--muted:#5b6168;--line:#d8dadd;--accent:#1e8449;--bad:#c0392b;--card:#ffffff}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--fg:#e6e7e9;--muted:#a3a8ae;--line:#33373c;--accent:#4cc27a;--bad:#e5735f;--card:#1c1f23}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:980px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:1.75rem;line-height:1.25;margin:0 0 6px}
+h2{font-size:1.2rem;margin:40px 0 10px;padding-top:8px;border-top:1px solid var(--line)}
+p,li{max-width:76ch}
+.sub{color:var(--muted);margin:0 0 20px}
+a{color:var(--accent)}
+video,img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+figure{margin:18px 0}
+figcaption{color:var(--muted);font-size:.9rem;margin-top:6px;max-width:none}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:8px 0 20px;font-size:.95rem}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:transparent;font-weight:600}
+td.ok{color:var(--accent);font-weight:600}
+blockquote{margin:12px 0;padding:6px 14px;border-left:3px solid var(--line);color:var(--muted)}
+code{font-size:.88em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>Can an IMU-only tilt reference flag visual-inertial odometry degradation?</h1>
+<p class="sub">Arman Asgharpoor Golroudbari · 2026</p>
+<div class="links">
+  <a href="https://github.com/Armanasq/vio-health-monitor-ros2">Code and results</a>
+  <a href="https://github.com/Armanasq/vio-health-monitor-ros2/blob/main/REPORT.md">Report, part 1</a>
+  <a href="https://github.com/Armanasq/vio-health-monitor-ros2/blob/main/task4/REPORT_TASK4.md">Report, part 2</a>
+  <a href="https://github.com/Armanasq/vio-health-monitor-ros2/blob/main/PREREGISTRATION.md">Pre-registration</a>
+</div>
+
+<figure><img src="media/auroc_test.png" alt="AUROC of every health signal on the test set">
+<figcaption>AUROC of each health signal for flagging degraded OpenVINS windows, EuRoC MH_01-05 (15 runs, 15,899 windows), 95 % cluster-bootstrap CIs. Orange: estimator's own signals. Blue: IMU-only tilt disagreement. Green: spectral baseline. Grey: oracle. Source: <code>results/eval.json</code>.</figcaption></figure>
+
+<h2>The problem</h2>
+<p>Visual-inertial odometry such as <a href="https://github.com/rpng/open_vins">OpenVINS</a> (Geneva et al., ICRA 2020) can fail silently when the camera degrades. An IMU-only attitude estimate does not depend on the camera, so the disagreement between it and the estimator's tilt is a cheap candidate failure signal. Camera faults (blackout, blur, low contrast, frame drop, freeze) were injected in simulation into replays of the real <a href="https://doi.org/10.1177/0278364915620033">EuRoC</a> recordings (Burri et al., IJRR 2016), and each signal was scored against ground-truth degradation labels under a protocol fixed before any evaluation run.</p>
+
+<h2>Part 1: the tilt check does not work</h2>
+<p>All three pre-registered hypotheses fail. OpenVINS keeps its tilt within about 1.4° while its velocity estimate fails, so an IMU-only tilt check has nothing to detect. A positive control shows the monitor does flag injected attitude errors of 3-5° or more.</p>
+<div class="wrap"><table>
+<tr><th>signal</th><th>AUROC [95 % CI]</th></tr>
+<tr><td>velocity covariance</td><td>0.913 [0.829, 0.978]</td></tr>
+<tr><td>SLAM feature count</td><td>0.840 [0.645, 0.962]</td></tr>
+<tr><td>tilt, RIANN reference (H1 needs lower bound &gt; 0.6)</td><td>0.577 [0.457, 0.698], fail</td></tr>
+<tr><td>spectral baseline (Lanegger et al., re-implemented)</td><td>0.575 [0.498, 0.650]</td></tr>
+</table></div>
+<p>Source: <code>results/eval.json</code>. The test set has only 11 degrading events, so the intervals are wide.</p>
+
+<h2>Part 2: the covariance ranks failures but understates them</h2>
+<p>A second pre-registered study (152 injected events on MH_01-05, 76 degrading; blackout, blur, time offset, extrinsic rotation, IMU bias steps) asked whether the velocity covariance ranks failing windows well while the position error exceeds the predicted sigma.</p>
+<div class="wrap"><table>
+<tr><th>quantity</th><th>value [95 % CI]</th></tr>
+<tr><td>AUROC, velocity covariance</td><td>0.89 [0.80, 0.95]</td></tr>
+<tr><td>position error / predicted sigma, degrading events (median)</td><td>3.3 [2.6, 4.9]</td></tr>
+<tr><td>same, same windows of fault-free runs</td><td>1.16 [1.06, 2.90]</td></tr>
+<tr><td>same, in the gaps after the faults ended</td><td>4.9 [3.5, 6.9]</td></tr>
+<tr><td>AUROC gain of covariance over tilt check</td><td>+0.374 [0.207, 0.532]</td></tr>
+</table></div>
+<figure><img src="media/task4_rho_p.png" alt="Position error over predicted sigma per event"><figcaption>Position error divided by predicted sigma for the 69 degrading test events with a valid alignment window, and for the same windows in fault-free runs. Black bars: medians. Dashed line: 1. Source: <code>task4/results/event_table_t4.csv</code>.</figcaption></figure>
+<p>What did not hold: the covariance does not rank time-offset (0.88 [0.61, 0.98]) or extrinsic-rotation (0.73 [0.58, 0.83]) failures, and the tilt check does not rank extrinsic failures (0.452 [0.301, 0.581]). IMU bias steps make the estimator diverge and are understated by about 12 times. Source: <code>task4/results/verdict.json</code>, <code>task4/REPORT_TASK4.md</code>.</p>
+
+<h2>Limitations</h2>
+<p>One estimator and one dataset; injected faults are synthetic and do not corrupt attitude; some fault types rarely degrade OpenVINS, so their intervals are wide; EuRoC ground-truth velocity has unknown noise; part 1 deviations from the pre-registration are listed in the report.</p>
+
+<h2>Reproduce</h2>
+<p>ROS 2 Humble, Python 3.10, pinned requirements, OpenVINS at a pinned commit; see the <a href="https://github.com/Armanasq/vio-health-monitor-ros2#build-and-run">README</a>. Cite via <a href="https://github.com/Armanasq/vio-health-monitor-ros2/blob/main/CITATION.cff">CITATION.cff</a>. MIT licence; OpenVINS (GPL-3.0) and EuRoC keep their own licences.</p>
+</main>
+</body>
+</html>

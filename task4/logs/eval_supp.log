@@ -1,0 +1,2 @@
+supp {'injected': 37, 'uncontaminated': 37, 'degrading': 25, 'excluded_align': 0, 'scheduled': 37, 'lost_after_divergence': 0}
+test_supp {'injected': 189, 'uncontaminated': 189, 'degrading': 101, 'excluded_align': 9, 'scheduled': 192, 'lost_after_divergence': 3}

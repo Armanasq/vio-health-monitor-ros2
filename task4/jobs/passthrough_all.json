@@ -1,0 +1,50 @@
+[
+ {
+  "name": "passthrough/V1_01_easy",
+  "seq": "V1_01_easy",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "passthrough/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "passthrough/V1_03_difficult",
+  "seq": "V1_03_difficult",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "passthrough/MH_01_easy",
+  "seq": "MH_01_easy",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "passthrough/MH_02_easy",
+  "seq": "MH_02_easy",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "passthrough/MH_03_medium",
+  "seq": "MH_03_medium",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "passthrough/MH_04_difficult",
+  "seq": "MH_04_difficult",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "passthrough/MH_05_difficult",
+  "seq": "MH_05_difficult",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ }
+]

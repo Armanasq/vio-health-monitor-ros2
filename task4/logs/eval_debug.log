@@ -1,0 +1,1 @@
+test {'injected': 74, 'uncontaminated': 74, 'degrading': 37, 'excluded_align': 5, 'scheduled': 77, 'lost_after_divergence': 3}

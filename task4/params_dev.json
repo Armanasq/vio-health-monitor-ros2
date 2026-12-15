@@ -1,0 +1,3 @@
+{"name": "dev_v1", "types": {"blackout": 1, "blur": 1, "time_offset": 1, "extrinsic": 1, "imu_bias": 1},
+ "durations": {"blackout": [4, 8, 12], "blur": [4, 8, 12], "time_offset": [4, 8, 12], "extrinsic": [4, 8, 12], "imu_bias": [4, 8, 12]},
+ "blur_bands": ["A", "B", "C"], "gap": [12.0, 16.0]}

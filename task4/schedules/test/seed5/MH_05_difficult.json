@@ -1,0 +1,36 @@
+{
+ "sequence": "MH_05_difficult",
+ "t0_ns": 1403638518077829376,
+ "seed": 5,
+ "bag_start_offset_s": 14,
+ "sequence_duration_s": 113.60000000000001,
+ "params": "test",
+ "events": [
+  {
+   "id": 0,
+   "t_start": 41.071,
+   "duration": 4.0,
+   "type": "time_offset",
+   "dt_ms": 10
+  },
+  {
+   "id": 1,
+   "t_start": 58.836,
+   "duration": 8.0,
+   "type": "extrinsic",
+   "angle_deg": 4,
+   "axis_imu": [
+    0.67058,
+    -0.72309,
+    0.1657
+   ],
+   "ramp_s": 1.5
+  },
+  {
+   "id": 2,
+   "t_start": 79.548,
+   "duration": 4.0,
+   "type": "blackout"
+  }
+ ]
+}

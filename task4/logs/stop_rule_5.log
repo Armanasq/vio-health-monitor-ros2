@@ -1,0 +1,1 @@
+{"pass": 5, "uncontaminated": {"blackout": 24, "blur": 24, "time_offset": 22, "extrinsic": 19, "imu_bias": 4}, "degrading": {"blackout": 17, "blur": 10, "time_offset": 4, "extrinsic": 12, "imu_bias": 3}, "total_degrading": 46, "types_required": ["blackout", "blur", "time_offset", "extrinsic", "imu_bias"], "stop": false}

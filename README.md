@@ -8,6 +8,19 @@ into EuRoC replays running through OpenVINS. Candidate health signals were then 
 degradation labels, under a protocol fixed before any evaluation run ([`PREREGISTRATION.md`](PREREGISTRATION.md), commit
 `260f4a5`).
 
+Project page: https://armanasq.github.io/vio-health-monitor-ros2/
+
+![AUROC of every health signal on the test set](figs/auroc_test.png)
+*AUROC of each health signal for flagging degraded VIO windows, with 95 % cluster-bootstrap CIs, on the pre-registered test set (EuRoC MH_01-05, 15 runs). Source: [`results/eval.json`](results/eval.json); second-part figure: [`figs/task4_rho_p.png`](figs/task4_rho_p.png).*
+
+## Why it matters
+
+Visual-inertial odometry such as [OpenVINS](https://github.com/rpng/open_vins) can fail silently when the camera degrades, and a robot needs a signal that says so. An IMU-only attitude estimate is independent of the camera, so its disagreement with the estimator's tilt is a cheap candidate. This study tests that idea on [EuRoC](https://projects.asl.ethz.ch/datasets/doku.php?id=kmavvisualinertialdatasets), then asks in a second pre-registered part whether the estimator's own covariance ranks failures well but understates their size.
+
+## Data
+
+EuRoC MAV, Machine Hall (MH_01-05) and Vicon Room 1 (V1_01-03) sequences, real recordings ([Burri et al., 2016](https://doi.org/10.1177/0278364915620033)), downloaded by `scripts/download_euroc.sh` (about 25 GB, MD5-checked). The faults are **injected in simulation** at topic level: the camera images and, in the second part, the IMU stream are altered by seeded ROS 2 nodes while the bag is replayed. V1 sequences calibrate thresholds, MH sequences are the test set. V2 sequences were not used. Nothing is simulated beyond the injected faults.
+
 ## Abstract
 
 The hypothesis was that an independent IMU-only attitude reference could detect VIO failures early. Four references
@@ -93,10 +106,29 @@ ros2 bag play data/bags/MH_01_easy      # images stored on /camX/image_raw_clean
 
 - **Full reproduction** (`reproduce.sh`): MD5-verified EuRoC download (about 25 GB), build, conversion, 32 replays,
   evaluation and figures. It takes about 2 h of real-time replays.
+- **Part 2** (`task4/`): schedules are frozen in `task4/schedules/`. `task4/drive_stage2.sh` runs the test and validation replays (0.33x real time, 6 in parallel), then `python task4/evaluate_t4.py` and `python task4/report_tables.py` produce `task4/results/`. The run recordings are not included, so only the numbers can be checked without the EuRoC bags and a ROS 2 build.
+- **Environment:** Python 3.10 (Ubuntu 22.04) with the versions pinned in [`requirements.txt`](requirements.txt). No GPU is needed; the TG-DCM ONNX model runs on CPU.
 - **Parameters, topics and caveats:** [`USAGE.md`](USAGE.md).
 - **Gyro bias:** set `gyro_bias`. On raw IMU the learned references are 7–8° off without it.
 
-## Key results (pre-registered test: EuRoC MH_01–05, 15 runs)
+## Results at a glance
+
+| part | quantity | value [95 % CI] | source |
+|---|---|---|---|
+| 1 | AUROC, IMU-only tilt (RIANN), H1 requires lower CI bound > 0.6 | 0.577 [0.457, 0.698], FAIL | `results/eval.json` |
+| 1 | AUROC, velocity covariance | 0.913 [0.829, 0.978] | `results/eval.json` |
+| 1 | AUROC, SLAM feature count | 0.840 [0.645, 0.962] | `results/eval.json` |
+| 2 | AUROC, velocity covariance, 152 events (76 degrading) | 0.89 [0.80, 0.95] | `task4/results/verdict.json` (H1) |
+| 2 | position error / predicted sigma, degrading events (median) | 3.3 [2.6, 4.9] | `task4/results/verdict.json` (H2a) |
+| 2 | same, same time windows of fault-free runs | 1.16 [1.06, 2.90] | `task4/REPORT_TASK4.md` §4 |
+| 2 | same, in the gaps after the faults ended | 4.9 [3.5, 6.9] | `task4/REPORT_TASK4.md` §4 |
+| 2 | AUROC, covariance minus tilt check (H3) | +0.374 [0.207, 0.532] | `task4/results/verdict.json` |
+| 2 | AUROC, tilt check on IMU-bias steps (H4, lower bound > 0.6 required) | 0.779 [0.581, 0.932], FAIL | `task4/results/verdict.json` |
+| 2 | AUROC, tilt check on extrinsic rotation (H4) | 0.452 [0.301, 0.581], FAIL | `task4/results/verdict.json` |
+
+Details of each part follow.
+
+## Part 1: key results (pre-registered test: EuRoC MH_01–05, 15 runs)
 
 Source: [`results/eval.json`](results/eval.json). Labels are 10 Hz windows; a window is degraded when the body-frame
 velocity error exceeds 0.2 m/s. Each threshold is a split-conformal 1.5 % false-alarm quantile computed on the V1
@@ -120,9 +152,7 @@ calibration runs. CIs come from a cluster bootstrap over 10-s blocks.
 | H2: tilt flags earlier than position covariance | **FAIL**: tilt was later, median +1.75 s, CI [0.0, 4.9] s (8 paired events) |
 | H3: tilt beats the spectral baseline | **FAIL**: ΔAUROC +0.003, CI [−0.155, +0.179] |
 
-![AUROC of every health signal on the test set](figs/auroc_test.png)
-*AUROC with 95 % cluster-bootstrap CIs. Orange: the estimator's own signals. Blue: IMU-only tilt disagreement. Green:
-spectral baseline. Grey: oracle.*
+*In the figure above: orange bars are the estimator's own signals, blue IMU-only tilt disagreement, green the spectral baseline, grey the oracle.*
 
 ![Tilt error during outages](figs/physics_outage_tilt.png)
 *Why the tilt check fails. The figure covers 4–8 s camera outages (18 drop/blackout events). The estimator's maximum
@@ -142,7 +172,7 @@ velocity error and the covariance respond. The tilt disagreement is dominated by
 - **Runtime.** The monitor costs 1.09 ms mean CPU per IMU message with four references at 200 Hz, about 22 % of one
   core (`results/monitor_runtime.json`).
 
-## Follow-up (post-hoc, exploratory; not part of the pre-registered test)
+## Part 1 follow-up (post-hoc, exploratory; not part of the pre-registered test)
 
 [`followup/README.md`](followup/README.md) reuses the same recorded runs; no new replays were made.
 
@@ -166,6 +196,30 @@ velocity error and the covariance respond. The tilt disagreement is dominated by
 
 ![Velocity covariance calibration](followup/figs/e2_calibration.png)
 
+## Part 2: Task 4 (pre-registered follow-up)
+
+A second pre-registered study ([`task4/PREREG_TASK4.md`](task4/PREREG_TASK4.md), commit hashes in `task4/PREREG_COMMIT.txt`) asks
+whether OpenVINS' covariance ranks failing windows well but understates the error. It uses the same EuRoC replays with injected
+faults (blackout, blur, time offset, extrinsic rotation, IMU bias steps), frozen schedules, and the five Machine Hall test
+sequences (MH_01-05). Full report: [`task4/REPORT_TASK4.md`](task4/REPORT_TASK4.md). Verdict by the pre-registered rule: confirmed, with three revisions listed in the report.
+
+On the test set (152 injected events, 76 degrading; intervals are 95 %, clustered bootstrap):
+
+- The velocity covariance ranks failing windows with AUROC 0.89 [0.80, 0.95].
+- In degrading events the position error is 3.3 [2.6, 4.9] times the predicted sigma (median), against 1.16 [1.06, 2.90] on the same
+  time windows of fault-free runs.
+- After the faults have ended, in the gaps of the injected runs, the position error stays at 4.9 [3.5, 6.9] times the predicted
+  sigma while the covariance returns to its clean level.
+
+Two of the report's pre-registered hypotheses did not hold: the tilt check does not rank extrinsic-rotation failures (H4) and the covariance does not rank time-offset or extrinsic failures (AUROC 0.88 [0.61, 0.98] and 0.73 [0.58, 0.83], `task4/REPORT_TASK4.md`). IMU-bias steps make the estimator diverge and are understated by about 12x.
+
+![Position error over predicted sigma per event](figs/task4_rho_p.png)
+*Position error divided by predicted sigma (rho_p) for the 69 degrading test events with a valid alignment window, and for the same windows in fault-free runs; black bars are medians, dashed line is 1. Source: `task4/results/event_table_t4.csv`, script `scripts/make_figure_task4.py`.*
+
+Per-event tables and verdicts are in `task4/results/` (`verdict.json`, `eval_t4.json`, `event_table_t4.csv`). Re-running the
+evaluation (`task4/evaluate_t4.py`) needs the run recordings, which are not included; they are produced by
+`task4/run_batch_t4.py` from the EuRoC bags.
+
 ## Limitations
 
 - **Small test set.** 5 sequences, 24 evaluated runs and only 11 degrading events. The V2 sequences were dropped
@@ -175,6 +229,7 @@ velocity error and the covariance respond. The tilt disagreement is dominated by
 - **The injected camera faults do not corrupt attitude.** Attitude-corrupting failures were not produced: bad
   extrinsics, time-offset jumps, long outages on a consumer-grade IMU. A tilt check may matter there.
 - **One estimator** (OpenVINS) and one platform (EuRoC MAV).
+- **Part 2:** the injected faults are synthetic; time-offset and extrinsic events rarely degrade OpenVINS (7 and 18 degrading events), so their intervals are wide; the ground-truth velocity has unknown noise (hence the 2 cm/s allowance in the report); V2 sequences were never downloaded.
 - **Spectral baseline.** It follows the paper where the paper is specific. The axis combination and update rate are
   choices made here.
 - **Monitor fix after the evaluation.** The evaluated runs lost 0.08–0.46 % of IMU messages under parallel load. This
@@ -191,6 +246,7 @@ config/                    fault schedules (seeds 1, 2), sequence metadata, data
 results/                   evaluation outputs (JSON/CSV) quoted in REPORT.md
 figs/                      figures
 followup/                  post-hoc analyses: scripts, results, figures, literature check
+task4/                     second pre-registered study: preregistration, schedules, scripts, results, REPORT_TASK4.md
 REPORT.md  PREREGISTRATION.md  PROGRESS.md (timestamped stage log)  USAGE.md  docs/READING.md  reproduce.sh
 ```
 
@@ -200,14 +256,15 @@ Not included: EuRoC data, rosbags, run recordings, build artefacts and the OpenV
 ## References
 
 - P. Geneva, K. Eckenhoff, W. Lee, Y. Yang, G. Huang. *OpenVINS: A Research Platform for Visual-Inertial Estimation.*
-  ICRA 2020. https://github.com/rpng/open_vins
-- M. Burri et al. *The EuRoC micro aerial vehicle datasets.* IJRR 35(10), 2016.
-- Lanegger, Oleynikova, Siegwart, Pantic. *When Your State Estimator Has Lost The Plot: Detecting Estimator Failures
+  ICRA 2020. https://doi.org/10.1109/ICRA40945.2020.9196524, code https://github.com/rpng/open_vins
+- M. Burri, J. Nikolic, P. Gohl, T. Schneider, J. Rehder, S. Omari, M. W. Achtelik, R. Siegwart. *The EuRoC micro aerial
+  vehicle datasets.* IJRR 35(10), 2016. https://doi.org/10.1177/0278364915620033
+- C. Lanegger, H. Oleynikova, R. Siegwart, M. Pantic. *When Your State Estimator Has Lost The Plot: Detecting Estimator Failures
   Via Spectral Analysis.* arXiv:2608.10623, 2026.
-- D. Weber, C. Gühmann, T. Seel. *RIANN — A Robust Neural Network Outperforms Attitude Estimation Filters.* AI 2(3),
-  2021.
+- D. Weber, C. Gühmann, T. Seel. *RIANN - A Robust Neural Network Outperforms Attitude Estimation Filters.* AI 2(3),
+  2021. https://doi.org/10.3390/ai2030028
 - D. Laidig, T. Seel. *VQF: Highly Accurate IMU Orientation Estimation with Bias Estimation and Magnetic Disturbance
-  Rejection.* Information Fusion, 2023.
+  Rejection.* Information Fusion 91, 2023. https://doi.org/10.1016/j.inffus.2022.10.014
 
 
 Licence: MIT for the code in this repository (see [`LICENSE`](LICENSE)). OpenVINS (GPL-3.0), EuRoC, RIANN and VQF are

@@ -1,0 +1,146 @@
+[
+ {
+  "name": "dev/default/seed101/V1_01_easy",
+  "seq": "V1_01_easy",
+  "schedule": "task4/schedules/dev/seed101/V1_01_easy.json",
+  "config": ""
+ },
+ {
+  "name": "dev/default/seed101/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "task4/schedules/dev/seed101/V1_02_medium.json",
+  "config": ""
+ },
+ {
+  "name": "dev/default/seed101/V1_03_difficult",
+  "seq": "V1_03_difficult",
+  "schedule": "task4/schedules/dev/seed101/V1_03_difficult.json",
+  "config": ""
+ },
+ {
+  "name": "dev/default/seed102/V1_01_easy",
+  "seq": "V1_01_easy",
+  "schedule": "task4/schedules/dev/seed102/V1_01_easy.json",
+  "config": ""
+ },
+ {
+  "name": "dev/default/seed102/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "task4/schedules/dev/seed102/V1_02_medium.json",
+  "config": ""
+ },
+ {
+  "name": "dev/default/seed102/V1_03_difficult",
+  "seq": "V1_03_difficult",
+  "schedule": "task4/schedules/dev/seed102/V1_03_difficult.json",
+  "config": ""
+ },
+ {
+  "name": "dev/default/seed103/V1_01_easy",
+  "seq": "V1_01_easy",
+  "schedule": "task4/schedules/dev/seed103/V1_01_easy.json",
+  "config": ""
+ },
+ {
+  "name": "dev/default/seed103/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "task4/schedules/dev/seed103/V1_02_medium.json",
+  "config": ""
+ },
+ {
+  "name": "dev/default/seed103/V1_03_difficult",
+  "seq": "V1_03_difficult",
+  "schedule": "task4/schedules/dev/seed103/V1_03_difficult.json",
+  "config": ""
+ },
+ {
+  "name": "dev/default/seed104/V1_01_easy",
+  "seq": "V1_01_easy",
+  "schedule": "task4/schedules/dev/seed104/V1_01_easy.json",
+  "config": ""
+ },
+ {
+  "name": "dev/default/seed104/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "task4/schedules/dev/seed104/V1_02_medium.json",
+  "config": ""
+ },
+ {
+  "name": "dev/default/seed104/V1_03_difficult",
+  "seq": "V1_03_difficult",
+  "schedule": "task4/schedules/dev/seed104/V1_03_difficult.json",
+  "config": ""
+ },
+ {
+  "name": "dev/nocalib/seed101/V1_01_easy",
+  "seq": "V1_01_easy",
+  "schedule": "task4/schedules/dev/seed101/V1_01_easy.json",
+  "config": "task4/config/euroc_mav_nocalib"
+ },
+ {
+  "name": "dev/nocalib/seed101/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "task4/schedules/dev/seed101/V1_02_medium.json",
+  "config": "task4/config/euroc_mav_nocalib"
+ },
+ {
+  "name": "dev/nocalib/seed101/V1_03_difficult",
+  "seq": "V1_03_difficult",
+  "schedule": "task4/schedules/dev/seed101/V1_03_difficult.json",
+  "config": "task4/config/euroc_mav_nocalib"
+ },
+ {
+  "name": "dev/nocalib/seed102/V1_01_easy",
+  "seq": "V1_01_easy",
+  "schedule": "task4/schedules/dev/seed102/V1_01_easy.json",
+  "config": "task4/config/euroc_mav_nocalib"
+ },
+ {
+  "name": "dev/nocalib/seed102/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "task4/schedules/dev/seed102/V1_02_medium.json",
+  "config": "task4/config/euroc_mav_nocalib"
+ },
+ {
+  "name": "dev/nocalib/seed102/V1_03_difficult",
+  "seq": "V1_03_difficult",
+  "schedule": "task4/schedules/dev/seed102/V1_03_difficult.json",
+  "config": "task4/config/euroc_mav_nocalib"
+ },
+ {
+  "name": "dev/nocalib/seed103/V1_01_easy",
+  "seq": "V1_01_easy",
+  "schedule": "task4/schedules/dev/seed103/V1_01_easy.json",
+  "config": "task4/config/euroc_mav_nocalib"
+ },
+ {
+  "name": "dev/nocalib/seed103/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "task4/schedules/dev/seed103/V1_02_medium.json",
+  "config": "task4/config/euroc_mav_nocalib"
+ },
+ {
+  "name": "dev/nocalib/seed103/V1_03_difficult",
+  "seq": "V1_03_difficult",
+  "schedule": "task4/schedules/dev/seed103/V1_03_difficult.json",
+  "config": "task4/config/euroc_mav_nocalib"
+ },
+ {
+  "name": "dev/nocalib/seed104/V1_01_easy",
+  "seq": "V1_01_easy",
+  "schedule": "task4/schedules/dev/seed104/V1_01_easy.json",
+  "config": "task4/config/euroc_mav_nocalib"
+ },
+ {
+  "name": "dev/nocalib/seed104/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "task4/schedules/dev/seed104/V1_02_medium.json",
+  "config": "task4/config/euroc_mav_nocalib"
+ },
+ {
+  "name": "dev/nocalib/seed104/V1_03_difficult",
+  "seq": "V1_03_difficult",
+  "schedule": "task4/schedules/dev/seed104/V1_03_difficult.json",
+  "config": "task4/config/euroc_mav_nocalib"
+ }
+]

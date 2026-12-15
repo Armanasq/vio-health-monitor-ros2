@@ -1,0 +1,15 @@
+clean done Fri Dec  4 03:59:14 AM +0330 2026
+threshold 0.091 s from 16 clean controls (max L95 0.027); invalid now: 0
+task4/jobs/test_1_2_3_4.json 20
+task4/jobs/val_201_202_203.json 9
+stage2a done Fri Dec  4 04:35:40 AM +0330 2026
+task4/jobs/test_5.json 5
+pass 5 done Fri Dec  4 04:43:13 AM +0330 2026
+task4/jobs/test_6.json 5
+pass 6 done Fri Dec  4 04:51:09 AM +0330 2026
+task4/jobs/test_7.json 5
+pass 7 done Fri Dec  4 04:58:43 AM +0330 2026
+task4/jobs/test_8.json 5
+pass 8 done Fri Dec  4 05:06:16 AM +0330 2026
+{"pass": 8, "uncontaminated": {"blackout": 39, "blur": 36, "time_offset": 32, "extrinsic": 32, "imu_bias": 13}, "degrading": {"blackout": 28, "blur": 13, "time_offset": 7, "extrinsic": 18, "imu_bias": 10}, "total_degrading": 76, "types_required": ["blackout", "blur", "time_offset", "extrinsic", "imu_bias"], "stop": true}
+stage2 finished Fri Dec  4 05:06:17 AM +0330 2026

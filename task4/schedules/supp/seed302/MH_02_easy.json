@@ -1,0 +1,53 @@
+{
+ "sequence": "MH_02_easy",
+ "t0_ns": 1403636858651666432,
+ "seed": 302,
+ "bag_start_offset_s": 35,
+ "sequence_duration_s": 151.950000128,
+ "params": "supp_imu",
+ "events": [
+  {
+   "id": 0,
+   "t_start": 60.105,
+   "duration": 4.0,
+   "type": "time_offset",
+   "dt_ms": 50
+  },
+  {
+   "id": 1,
+   "t_start": 78.835,
+   "duration": 8.0,
+   "type": "extrinsic",
+   "angle_deg": 5,
+   "axis_imu": [
+    0.64735,
+    0.76119,
+    -0.03898
+   ],
+   "ramp_s": 1.5
+  },
+  {
+   "id": 2,
+   "t_start": 101.477,
+   "duration": 8.0,
+   "type": "blackout"
+  },
+  {
+   "id": 3,
+   "t_start": 122.239,
+   "duration": 8.0,
+   "type": "imu_bias",
+   "mode": "accel",
+   "gyro_step": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "accel_step": [
+    0.18389,
+    0.04839,
+    0.15501
+   ]
+  }
+ ]
+}

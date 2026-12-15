@@ -1,0 +1,40 @@
+{
+ "sequence": "V1_03_difficult",
+ "t0_ns": 1403715886584058112,
+ "seed": 101,
+ "bag_start_offset_s": 0,
+ "sequence_duration_s": 107.4,
+ "params": "dev_v1",
+ "events": [
+  {
+   "id": 0,
+   "t_start": 25.768,
+   "duration": 8.0,
+   "type": "blackout"
+  },
+  {
+   "id": 1,
+   "t_start": 47.443,
+   "duration": 4.0,
+   "type": "imu_bias",
+   "mode": "both",
+   "gyro_step": [
+    -0.00185,
+    0.03045,
+    0.01543
+   ],
+   "accel_step": [
+    -0.06319,
+    -0.07608,
+    0.01478
+   ]
+  },
+  {
+   "id": 2,
+   "t_start": 66.535,
+   "duration": 8.0,
+   "type": "time_offset",
+   "dt_ms": 10
+  }
+ ]
+}

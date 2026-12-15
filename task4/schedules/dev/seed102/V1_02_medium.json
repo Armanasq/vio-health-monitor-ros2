@@ -1,0 +1,30 @@
+{
+ "sequence": "V1_02_medium",
+ "t0_ns": 1403715523912143104,
+ "seed": 102,
+ "bag_start_offset_s": 0,
+ "sequence_duration_s": 85.449999872,
+ "params": "dev_v1",
+ "events": [
+  {
+   "id": 0,
+   "t_start": 25.61,
+   "duration": 12.0,
+   "type": "time_offset",
+   "dt_ms": -10
+  },
+  {
+   "id": 1,
+   "t_start": 53.17,
+   "duration": 8.0,
+   "type": "extrinsic",
+   "angle_deg": 3,
+   "axis_imu": [
+    0.70207,
+    -0.24608,
+    0.66823
+   ],
+   "ramp_s": 1.5
+  }
+ ]
+}

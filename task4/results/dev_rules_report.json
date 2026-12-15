@@ -1,0 +1,65 @@
+{
+ "n_events": {
+  "default": 31,
+  "nocalib": 31
+ },
+ "R1": {
+  "y_default": 0.45454545454545453,
+  "y_nocalib": 0.36363636363636365,
+  "chosen": "default"
+ },
+ "by_type": {
+  "blackout": {
+   "yield": 0.8333333333333334,
+   "n": 6,
+   "n_degrading": 5,
+   "n_diverging": 0,
+   "divergence_rate": 0.0
+  },
+  "blur": {
+   "yield": 0.8333333333333334,
+   "n": 6,
+   "n_degrading": 5,
+   "n_diverging": 0,
+   "divergence_rate": 0.0
+  },
+  "time_offset": {
+   "yield": 0.6,
+   "n": 5,
+   "n_degrading": 3,
+   "n_diverging": 0,
+   "divergence_rate": 0.0
+  },
+  "extrinsic": {
+   "yield": 0.3333333333333333,
+   "n": 6,
+   "n_degrading": 2,
+   "n_diverging": 0,
+   "divergence_rate": 0.0
+  },
+  "imu_bias": {
+   "yield": 0.875,
+   "n": 8,
+   "n_degrading": 7,
+   "n_diverging": 6,
+   "divergence_rate": 0.75
+  }
+ },
+ "R6_destructive": [
+  "imu_bias"
+ ],
+ "blur_bands": {
+  "A": {
+   "yield": 0.6666666666666666,
+   "n": 3
+  },
+  "B": {
+   "yield": 1.0,
+   "n": 2
+  },
+  "C": {
+   "yield": 1.0,
+   "n": 1
+  }
+ }
+}

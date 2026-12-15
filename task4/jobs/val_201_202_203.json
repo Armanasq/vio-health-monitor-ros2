@@ -1,0 +1,56 @@
+[
+ {
+  "name": "val/seed201/V1_01_easy",
+  "seq": "V1_01_easy",
+  "schedule": "task4/schedules/val/seed201/V1_01_easy.json",
+  "config": ""
+ },
+ {
+  "name": "val/seed201/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "task4/schedules/val/seed201/V1_02_medium.json",
+  "config": ""
+ },
+ {
+  "name": "val/seed201/V1_03_difficult",
+  "seq": "V1_03_difficult",
+  "schedule": "task4/schedules/val/seed201/V1_03_difficult.json",
+  "config": ""
+ },
+ {
+  "name": "val/seed202/V1_01_easy",
+  "seq": "V1_01_easy",
+  "schedule": "task4/schedules/val/seed202/V1_01_easy.json",
+  "config": ""
+ },
+ {
+  "name": "val/seed202/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "task4/schedules/val/seed202/V1_02_medium.json",
+  "config": ""
+ },
+ {
+  "name": "val/seed202/V1_03_difficult",
+  "seq": "V1_03_difficult",
+  "schedule": "task4/schedules/val/seed202/V1_03_difficult.json",
+  "config": ""
+ },
+ {
+  "name": "val/seed203/V1_01_easy",
+  "seq": "V1_01_easy",
+  "schedule": "task4/schedules/val/seed203/V1_01_easy.json",
+  "config": ""
+ },
+ {
+  "name": "val/seed203/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "task4/schedules/val/seed203/V1_02_medium.json",
+  "config": ""
+ },
+ {
+  "name": "val/seed203/V1_03_difficult",
+  "seq": "V1_03_difficult",
+  "schedule": "task4/schedules/val/seed203/V1_03_difficult.json",
+  "config": ""
+ }
+]

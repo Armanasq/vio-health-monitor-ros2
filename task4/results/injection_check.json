@@ -1,0 +1,26 @@
+{
+ "events_checked": 312,
+ "per_type_[checked, ok]": {
+  "extrinsic": [
+   64,
+   64
+  ],
+  "blur": [
+   68,
+   68
+  ],
+  "imu_bias": [
+   43,
+   43
+  ],
+  "time_offset": [
+   68,
+   68
+  ],
+  "blackout": [
+   69,
+   69
+  ]
+ },
+ "not_ok": []
+}

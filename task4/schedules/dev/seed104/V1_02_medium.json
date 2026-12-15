@@ -1,0 +1,33 @@
+{
+ "sequence": "V1_02_medium",
+ "t0_ns": 1403715523912143104,
+ "seed": 104,
+ "bag_start_offset_s": 0,
+ "sequence_duration_s": 85.449999872,
+ "params": "dev_v1",
+ "events": [
+  {
+   "id": 0,
+   "t_start": 26.815,
+   "duration": 8.0,
+   "type": "imu_bias",
+   "mode": "both",
+   "gyro_step": [
+    0.00637,
+    0.01018,
+    0.01159
+   ],
+   "accel_step": [
+    0.32048,
+    0.06396,
+    -0.13956
+   ]
+  },
+  {
+   "id": 1,
+   "t_start": 50.464,
+   "duration": 8.0,
+   "type": "blackout"
+  }
+ ]
+}

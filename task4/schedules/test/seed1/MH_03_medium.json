@@ -1,0 +1,45 @@
+{
+ "sequence": "MH_03_medium",
+ "t0_ns": 1403637130538319104,
+ "seed": 1,
+ "bag_start_offset_s": 5,
+ "sequence_duration_s": 134.949999872,
+ "params": "test",
+ "events": [
+  {
+   "id": 0,
+   "t_start": 32.337,
+   "duration": 8.0,
+   "type": "extrinsic",
+   "angle_deg": 4,
+   "axis_imu": [
+    0.48683,
+    0.87227,
+    -0.04626
+   ],
+   "ramp_s": 1.5
+  },
+  {
+   "id": 1,
+   "t_start": 53.875,
+   "duration": 8.0,
+   "type": "blackout"
+  },
+  {
+   "id": 2,
+   "t_start": 74.178,
+   "duration": 8.0,
+   "type": "blur",
+   "band": "C",
+   "length_px": 192,
+   "angle_deg": 48.3
+  },
+  {
+   "id": 3,
+   "t_start": 97.71,
+   "duration": 8.0,
+   "type": "time_offset",
+   "dt_ms": -30
+  }
+ ]
+}

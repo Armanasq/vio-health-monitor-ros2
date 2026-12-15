@@ -1,0 +1,98 @@
+[
+ {
+  "name": "clean/a/V1_01_easy",
+  "seq": "V1_01_easy",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "clean/b/V1_01_easy",
+  "seq": "V1_01_easy",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "clean/a/MH_01_easy",
+  "seq": "MH_01_easy",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "clean/b/MH_01_easy",
+  "seq": "MH_01_easy",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "clean/a/MH_03_medium",
+  "seq": "MH_03_medium",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "clean/b/MH_03_medium",
+  "seq": "MH_03_medium",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "clean/a/MH_02_easy",
+  "seq": "MH_02_easy",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "clean/b/MH_02_easy",
+  "seq": "MH_02_easy",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "clean/a/V1_03_difficult",
+  "seq": "V1_03_difficult",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "clean/b/V1_03_difficult",
+  "seq": "V1_03_difficult",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "clean/a/MH_05_difficult",
+  "seq": "MH_05_difficult",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "clean/b/MH_05_difficult",
+  "seq": "MH_05_difficult",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "clean/a/MH_04_difficult",
+  "seq": "MH_04_difficult",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "clean/b/MH_04_difficult",
+  "seq": "MH_04_difficult",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "clean/a/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ },
+ {
+  "name": "clean/b/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "config/schedules/clean.json",
+  "config": ""
+ }
+]

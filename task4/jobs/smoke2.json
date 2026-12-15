@@ -1,0 +1,14 @@
+[
+ {
+  "name": "dev/default/seed102/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "task4/schedules/dev/seed102/V1_02_medium.json",
+  "config": ""
+ },
+ {
+  "name": "dev/default/seed104/V1_02_medium",
+  "seq": "V1_02_medium",
+  "schedule": "task4/schedules/dev/seed104/V1_02_medium.json",
+  "config": ""
+ }
+]

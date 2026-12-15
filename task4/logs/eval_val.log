@@ -1,0 +1,1 @@
+val {'injected': 32, 'uncontaminated': 32, 'degrading': 10, 'excluded_align': 0, 'scheduled': 32, 'lost_after_divergence': 0}
